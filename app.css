@@ -447,6 +447,9 @@ button { font: inherit; color: inherit; }
 
 .side-row .card-title { font-size: 12px; }
 
+/* Myanmar type names differ too much in width to sit beside the year in a narrow card. */
+.side-row .meta:lang(my) { flex-direction: column; align-items: flex-start; }
+
 .side-row .card-toggle { top: 6px; right: 6px; width: 30px; height: 30px; }
 
 .card { position: relative; }
