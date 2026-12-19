@@ -2,6 +2,7 @@
 
 const TITLES = window.MCU_TITLES || [];
 const IMAGES = window.MCU_IMAGES || {};
+let PREWATCH = {};
 let RECAPS = {};
 let EASTER_EGGS = {};
 let STORY = [];
@@ -15,6 +16,7 @@ const LANG_MY = "my";
 
 const CONTENT_SCRIPTS = {
   [LANG_EN]: [
+    "data/prewatch.js",
     "data/recaps-infinity.js",
     "data/recaps-multiverse.js",
     "data/recaps-tv.js",
@@ -25,6 +27,7 @@ const CONTENT_SCRIPTS = {
   ],
   [LANG_MY]: [
     "data/my/titles.js",
+    "data/my/prewatch.js",
     "data/my/recaps-infinity.js",
     "data/my/recaps-multiverse.js",
     "data/my/recaps-tv.js",
@@ -75,6 +78,7 @@ const STRINGS = {
     type: "Type",
     phase: "Phase",
     inWorld: "In-world",
+    prewatch: "What to know before watching",
     spoilersComingSoon: "Recap, post-credits and easter eggs: coming soon.",
     spoilersAhead: "Spoilers ahead",
     spoilersLockText: "The recap, post-credits scenes and easter eggs unlock once you mark this as watched.",
@@ -140,6 +144,7 @@ const STRINGS = {
     type: "အမျိုးအစား",
     phase: "Phase",
     inWorld: "ဇာတ်လမ်းထဲက ခုနှစ်",
+    prewatch: "မကြည့်ခင် သိထားသင့်တာတွေ",
     spoilersComingSoon: "ဇာတ်လမ်းအကျဉ်း၊ post-credits ဇာတ်ကွက်တွေနဲ့ easter egg တွေကို မကြာခင် ထည့်ပေးပါမယ်။",
     spoilersAhead: "Spoiler တွေ ပါတယ်နော်",
     spoilersLockText: "ကြည့်ပြီးကြောင်း မှတ်လိုက်ရင် ဇာတ်လမ်းအကျဉ်း၊ post-credits ဇာတ်ကွက်တွေနဲ့ easter egg တွေကို ဖတ်လို့ရပါပြီ။",
@@ -863,7 +868,7 @@ function renderDetail() {
   detailSpoilersEl = createElement("div", "detail-spoilers");
 
   const content = createElement("div", "detail-content");
-  content.append(head, hook, detailSpoilersEl);
+  content.append(head, hook, createPrewatchSection(PREWATCH[title.id]), detailSpoilersEl);
   detailEl.append(bar, hero, content);
   renderDetailSpoilers();
 }
@@ -938,6 +943,17 @@ function createSources(urls) {
     sources.append(link);
   }
   return sources;
+}
+
+function createPrewatchSection(prewatch) {
+  const section = createSection(t("prewatch"));
+  if (!prewatch) {
+    section.append(createElement("p", "coming-soon", t("comingSoon")));
+    return section;
+  }
+  for (const paragraph of prewatch.context) section.append(createElement("p", "", paragraph));
+  section.append(createSources(prewatch.sources));
+  return section;
 }
 
 function createRecapSection(recap) {
@@ -1044,6 +1060,7 @@ function loadScript(src) {
 }
 
 function start() {
+  PREWATCH = window.MCU_PREWATCH || {};
   RECAPS = window.MCU_RECAPS || {};
   EASTER_EGGS = window.MCU_EASTER_EGGS || {};
   STORY = window.MCU_STORY || [];

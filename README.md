@@ -40,7 +40,7 @@ What you've watched and your language are saved in your browser only.
 | --- | --- |
 | `index.html`, `app.css`, `app.js` | The page |
 | `data/titles.js` | Titles, dates, phases and story order |
-| `data/recaps-*.js`, `data/eastereggs-*.js`, `data/story.js` | The English text |
+| `data/prewatch.js`, `data/recaps-*.js`, `data/eastereggs-*.js`, `data/story.js` | The English text |
 | `data/my/` | The same text in Myanmar |
 | `data/images.js` | TMDB image paths, made by `scripts/posters.mjs` |
 | `favicon.ico`, `assets/icons/`, `site.webmanifest` | The site icon in every size |
