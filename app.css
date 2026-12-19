@@ -474,6 +474,7 @@ button { font: inherit; color: inherit; }
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
+  min-height: 2lh; /* One-line titles keep room for two, so the year and tags line up. */
   font-size: 14px;
   font-weight: 650;
   line-height: 1.3;
