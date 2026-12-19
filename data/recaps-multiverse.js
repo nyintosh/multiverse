@@ -545,7 +545,7 @@ window.MCU_RECAPS = Object.assign(window.MCU_RECAPS || {}, {
   "eyes-of-wakanda": {
     hook: "Wakanda's secret agents travel through history to bring stolen vibranium home.",
     recap: [
-      "This animated series follows the Hatut Zaraze, Wakanda's secret warriors, across four stories. In 1260 BC, the disgraced Dora Milaje Noni hunts a rogue Wakandan named Nkati, who calls himself the Lion and raids the world with stolen technology. She defeats him and chooses to join the Hatut Zaraze.",
+      "This animated series follows the Hatut Zeraze, Wakanda's secret warriors, across four stories. In 1260 BC, the disgraced Dora Milaje Noni hunts a rogue Wakandan named Nkati, who calls himself the Lion and raids the world with stolen technology. She defeats him and chooses to join the Hatut Zeraze.",
       "In 1200 BC, agent B'Kai fights in the Trojan War under the name Memnon to recover a vibranium necklace from Helen of Troy. Achilles thinks he is a traitor, and B'Kai is forced to kill him.",
       "In 1400 AD, agent Basha steals a vibranium relic from K'un-Lun. Jorani, the Iron Fist of her time, follows him to Wakanda, and he helps her take it home.",
       "In 1896, Prince Tafari and his mentor Kuda recover a vibranium axe during the Battle of Adwa. A Black Panther from 500 years in the future warns them that Wakanda's isolation will doom it, and that the axe must be left behind so a future king can open Wakanda to the world. In the final shot, years later, Killmonger studies that same axe in a London museum, the one he steals in Black Panther.",
@@ -643,7 +643,7 @@ window.MCU_RECAPS = Object.assign(window.MCU_RECAPS || {}, {
       "The White Vision works in an Edinburgh pub he and Wanda once loved. Inside his mind live Tony Stark's old AIs, J.A.R.V.I.S., F.R.I.D.A.Y., E.D.I.T.H. and others, plus a captive Ultron. A bounty hunter called Paladin attacks to capture him, and Vision learns of Tommy Shepherd, a young man who says he is Vision's son Tommy Maximoff.",
       "Vision rescues Tommy, and J.A.R.V.I.S. deletes himself to save Vision. A synthetic serial killer called the Butcherbird Killer starts invading Vision's mind. She is Jocasta, an android based on a scientist named Jo Carrington.",
       "Ultron tricks Vision, takes over his body and leaves with Tommy, locking Vision and the AIs inside his mind. Jocasta plans to use mind-control nanobots. Vision finally accepts his past and his memories from Westview, and takes Tommy as his son.",
-      "The secret client behind it all is Virgil Horton, Jo Carrington's husband, who wanted to put his own mind into Vision's body. Ultron gains a new body from Jocasta's nanobots and kills Virgil, but Vision talks him down. Billy Maximoff arrives to help, and Vision and Tommy go to visit him.",
+      "The secret client behind it all is Virgil Horton, Jo Carrington's ex-husband, who wanted to put his own mind into Vision's body. Ultron gains a new body from Jocasta's nanobots and kills Virgil, but Vision talks him down. Billy Maximoff arrives to help, and Vision and Tommy go to visit him.",
     ],
     credits: [
       "Ultron is shown to have kept Jocasta's data drive.",
