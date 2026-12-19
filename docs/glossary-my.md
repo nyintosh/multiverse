@@ -300,6 +300,7 @@ How to read the note column:
 | Lylla | လိုင်လာ | transliterated |
 | Ronan | ရိုနန် | transliterated |
 | Thanos | သာနို့စ် | transliterated |
+| The Other | အစေခံ | described by role, not a name: "the master's servant" (owner, 19 Dec 2026) |
 | Collector | ကော်လက်တာ | transliterated |
 | Howard the Duck | ဟောဝပ် ဒ ဒပ်ခ် | transliterated |
 
