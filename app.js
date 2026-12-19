@@ -65,6 +65,7 @@ const progressFillEl = document.getElementById("progress-fill");
 const tabsEl = document.getElementById("tabs");
 const filtersEl = document.getElementById("filters");
 const detailEl = document.getElementById("detail");
+const aboutEl = document.getElementById("about");
 const panels = {
   [TAB_WATCH]: document.getElementById("panel-watch"),
   [TAB_TIMELINE]: document.getElementById("panel-timeline"),
@@ -726,6 +727,12 @@ detailEl.addEventListener("click", event => {
 detailEl.addEventListener("close", () => {
   detailTitleId = null;
   detailSpoilersEl = null;
+});
+
+document.getElementById("about-open").addEventListener("click", () => aboutEl.showModal());
+
+aboutEl.addEventListener("click", event => {
+  if (event.target === aboutEl) aboutEl.close();
 });
 
 renderTabs();

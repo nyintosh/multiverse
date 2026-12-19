@@ -452,8 +452,9 @@ button { font: inherit; color: inherit; }
   font-variant-numeric: tabular-nums;
 }
 
-.card.is-watched .poster img { opacity: 0.38; filter: grayscale(0.6); }
-.card.is-watched .card-title { color: var(--muted); }
+.card .poster img { opacity: 0.4; filter: grayscale(1); }
+.card.is-watched .poster img { opacity: 1; filter: none; }
+.card.is-watched .poster { box-shadow: 0 0 0 2px var(--accent), var(--shadow-poster); }
 
 .watch-toggle {
   display: inline-flex;
@@ -654,8 +655,8 @@ button { font: inherit; color: inherit; }
   font-size: 12px;
 }
 
-.tl-row.is-watched .poster img { opacity: 0.38; filter: grayscale(0.6); }
-.tl-row.is-watched .tl-title { color: var(--muted); }
+.tl-row .poster img { opacity: 0.4; filter: grayscale(1); }
+.tl-row.is-watched .poster img { opacity: 1; filter: none; }
 
 .row-toggle {
   position: absolute;
@@ -1138,21 +1139,54 @@ p.sources {
 
 .egg p { margin: 8px 0 0; }
 
-/* Footer */
+/* About */
 
-.site-footer {
-  border-top: 1px solid var(--line);
-  color: var(--faint);
-  font-size: 12px;
+.about-link {
+  position: relative;
+  z-index: 1;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
 }
 
-.site-footer-inner {
-  max-width: var(--max);
-  margin: 0 auto;
-  padding: 28px var(--page-pad) calc(36px + env(safe-area-inset-bottom));
+.about-link:hover { color: var(--text); }
+
+.about {
+  width: min(440px, calc(100% - 32px));
+  padding: 24px 24px 28px;
+  border: 1px solid var(--line-strong);
+  border-radius: 22px;
+  background: var(--surface);
+  color: var(--muted);
+  box-shadow: var(--shadow);
+  font-size: 14px;
+  line-height: 1.5;
 }
 
-.site-footer p { margin: 6px 0 0; max-width: 70ch; }
+.about::backdrop {
+  background: rgba(3, 3, 8, 0.72);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+
+.about-close-form { float: right; margin: -16px -16px 0 0; }
+
+.about-title {
+  margin: 0 0 12px;
+  color: var(--text);
+  font-size: 20px;
+}
+
+.about p { margin: 0 0 16px; }
+
+.about p:last-child { margin-bottom: 0; }
 
 .tmdb-link {
   display: inline-block;
