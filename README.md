@@ -43,6 +43,8 @@ What you've watched and your language are saved in your browser only.
 | `data/recaps-*.js`, `data/eastereggs-*.js`, `data/story.js` | The English text |
 | `data/my/` | The same text in Myanmar |
 | `data/images.js` | TMDB image paths, made by `scripts/posters.mjs` |
+| `favicon.ico`, `assets/icons/`, `site.webmanifest` | The site icon in every size |
+| `assets/social-preview.jpg` | The picture shown when the link is shared |
 | `docs/glossary-my.md` | The Myanmar spelling of every name |
 
 Title ids are fixed, because recaps, easter eggs and story chapters refer to them.
