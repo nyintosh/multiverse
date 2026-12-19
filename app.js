@@ -141,7 +141,7 @@ const STRINGS = {
     spoilersComingSoon: "ဇာတ်လမ်းအကျဉ်း၊ post-credits ဇာတ်ကွက်တွေနဲ့ easter egg တွေကို မကြာခင် ထည့်ပေးပါမယ်။",
     spoilersAhead: "Spoiler တွေ ပါတယ်နော်",
     spoilersLockText: "ကြည့်ပြီးကြောင်း မှတ်လိုက်ရင် ဇာတ်လမ်းအကျဉ်း၊ post-credits ဇာတ်ကွက်တွေနဲ့ easter egg တွေကို ဖတ်လို့ရပါပြီ။",
-    revealAnyway: "ဒါပေမဲ့ ဖွင့်ကြည့်မယ်",
+    revealAnyway: "ဖွင့်ကြည့်မယ်",
     sources: "ကိုးကား",
     recap: "ဇာတ်လမ်းအကျဉ်း",
     postCredits: "Post-credits ဇာတ်ကွက်",
