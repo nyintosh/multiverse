@@ -20,6 +20,8 @@
   --amber: #f5a524;
   --amber-text: #ffc061;
   --amber-soft: rgba(245, 165, 36, 0.1);
+  /* Filled buttons under white text; the brighter accent falls short of 4.5 contrast. */
+  --accent-fill: #d42a3c;
   --on-accent: #ffffff;
   --wordmark: linear-gradient(100deg, #ffffff 0%, #ffd4d8 30%, #ff5464 58%, #8b6dff 100%);
   --toolbar-bg: rgba(7, 7, 12, 0.74);
@@ -488,8 +490,8 @@ button { font: inherit; color: inherit; }
 .card-toggle:hover { border-color: #ffffff; }
 
 .card-toggle[aria-pressed="true"] {
-  border-color: var(--accent);
-  background: var(--accent);
+  border-color: var(--accent-fill);
+  background: var(--accent-fill);
   color: var(--on-accent);
 }
 
@@ -681,8 +683,8 @@ button { font: inherit; color: inherit; }
 .row-toggle:hover { border-color: var(--muted); color: var(--text); }
 
 .row-toggle[aria-pressed="true"] {
-  border-color: var(--accent);
-  background: var(--accent);
+  border-color: var(--accent-fill);
+  background: var(--accent-fill);
   color: var(--on-accent);
 }
 
@@ -788,7 +790,7 @@ button { font: inherit; color: inherit; }
   align-items: center;
   justify-content: center;
   border-radius: 50%;
-  background: var(--accent);
+  background: var(--accent-fill);
   color: var(--on-accent);
 }
 
@@ -847,7 +849,7 @@ button { font: inherit; color: inherit; }
   padding: 6px 16px;
   border: 0;
   border-radius: 999px;
-  background: var(--accent);
+  background: var(--accent-fill);
   color: var(--on-accent);
   font-size: 14px;
   font-weight: 650;
@@ -1023,8 +1025,8 @@ button { font: inherit; color: inherit; }
 .detail-toggle .icon { color: var(--faint); }
 
 .detail-toggle[aria-pressed="true"] {
-  border-color: var(--accent);
-  background: var(--accent);
+  border-color: var(--accent-fill);
+  background: var(--accent-fill);
   color: var(--on-accent);
 }
 
