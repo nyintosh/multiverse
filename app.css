@@ -1320,6 +1320,14 @@ p.sources:lang(my),
   .chapter { padding: 18px 16px; border-radius: 16px; }
 
   .strip { margin: 0 -16px; padding: 0 16px 4px; }
+
+  .chapter-lock-pill {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px 20px;
+    border-radius: 16px;
+    text-wrap: balance;
+  }
 }
 
 /* Tablet */
