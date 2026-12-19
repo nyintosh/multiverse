@@ -435,15 +435,13 @@ button { font: inherit; color: inherit; }
   padding: 4px var(--page-pad) 16px;
   display: grid;
   grid-auto-flow: column;
-  grid-auto-columns: 112px;
+  grid-auto-columns: 110px;
   gap: 12px;
   overflow-x: auto;
   scroll-snap-type: x proximity;
   scroll-padding-inline: var(--page-pad);
-  scrollbar-width: none;
+  scrollbar-width: thin;
 }
-
-.side-row::-webkit-scrollbar { display: none; }
 
 .side-row .card { scroll-snap-align: start; }
 
