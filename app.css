@@ -127,6 +127,7 @@ button { font: inherit; color: inherit; }
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
+  text-wrap: balance;
 }
 
 .wordmark {
@@ -224,6 +225,9 @@ button { font: inherit; color: inherit; }
 .filters {
   display: flex;
   gap: 8px;
+  /* The scroll box clips on both axes; this room keeps chip borders and focus rings whole. */
+  margin-block: -4px;
+  padding-block: 4px;
   overflow-x: auto;
   scrollbar-width: none;
 }
@@ -741,8 +745,9 @@ button { font: inherit; color: inherit; }
 
 .strip {
   list-style: none;
-  margin: 0 -20px;
-  padding: 0 20px 4px;
+  /* Extra room inside the scroll box so the watched ring and its glow aren't clipped. */
+  margin: -4px -20px -12px;
+  padding: 4px 20px 16px;
   display: grid;
   grid-auto-flow: column;
   grid-auto-columns: 64px;
@@ -1280,10 +1285,21 @@ p.sources:lang(my),
 
 .sources-label:lang(my) { font-size: 12px; }
 
+/* Clears the vowel signs that hang below Myanmar letters. */
+.about-link:lang(my) { text-underline-offset: 6px; }
+
 /* Phone */
 
 @media (max-width: 599px) {
   .tab { padding-inline: 8px; }
+
+  /* Chips that don't fit scroll from screen edge to screen edge and fade out there, instead of being cut inside the page margin. */
+  .filters {
+    margin-inline: calc(-1 * var(--page-pad));
+    padding-inline: var(--page-pad);
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 var(--page-pad), #000 calc(100% - var(--page-pad)), transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 var(--page-pad), #000 calc(100% - var(--page-pad)), transparent);
+  }
 
   .detail {
     width: 100%;
@@ -1319,7 +1335,7 @@ p.sources:lang(my),
 
   .chapter { padding: 18px 16px; border-radius: 16px; }
 
-  .strip { margin: 0 -16px; padding: 0 16px 4px; }
+  .strip { margin: -4px -16px -12px; padding: 4px 16px 16px; }
 
   .chapter-lock-pill {
     flex-direction: column;
