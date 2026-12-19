@@ -8,7 +8,7 @@
   --surface-3: #262636;
   --text: #f4f4f8;
   --muted: #a0a0b4;
-  --faint: #70708a;
+  --faint: #7a7a94;
   --line: rgba(255, 255, 255, 0.08);
   --line-strong: rgba(255, 255, 255, 0.18);
   --accent: #e8394a;
@@ -45,7 +45,7 @@
     --surface-3: #e3e1ea;
     --text: #15151d;
     --muted: #5c5c70;
-    --faint: #85859a;
+    --faint: #6a6a80;
     --line: rgba(20, 20, 40, 0.09);
     --line-strong: rgba(20, 20, 40, 0.18);
     --accent: #d42a3c;
@@ -896,14 +896,17 @@ button { font: inherit; color: inherit; }
   justify-content: center;
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 50%;
-  background: rgba(8, 8, 14, 0.6);
+  background: rgba(8, 8, 14, 0.88);
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
   color: #ffffff;
   cursor: pointer;
 }
 
-.detail-close:hover { background: rgba(8, 8, 14, 0.85); }
+.detail-close:hover { background: rgba(8, 8, 14, 0.96); }
+
+.detail-toggle[aria-pressed="true"] .label-unwatched,
+.detail-toggle[aria-pressed="false"] .label-watched { display: none; }
 
 .detail-hero {
   position: relative;

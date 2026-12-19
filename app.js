@@ -136,6 +136,7 @@ function createPoster(title) {
     img.width = 342;
     img.height = 513;
     img.alt = `${title.title} poster`;
+    img.addEventListener("load", () => { fallback.hidden = true; });
     img.addEventListener("error", () => { img.hidden = true; });
     img.src = tmdbImageUrl(POSTER_SIZE, images.poster);
     frame.append(img);
@@ -580,7 +581,7 @@ function renderDetail() {
 
   const actions = createElement("div", "detail-actions");
   const toggle = createWatchToggle(title, "detail-toggle");
-  toggle.append(createElement("span", "", "Watched"));
+  toggle.append(createElement("span", "label-unwatched", "Mark as watched"), createElement("span", "label-watched", "Watched"));
   actions.append(toggle);
 
   head.append(createPoster(title), info, createDetailFacts(title), actions);
