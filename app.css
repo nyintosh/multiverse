@@ -419,6 +419,38 @@ button { font: inherit; color: inherit; }
   gap: 18px 12px;
 }
 
+.side-heading {
+  margin: 24px 0 10px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+/* Bleeds to the page edge; the extra inner room keeps the watched ring from being clipped. */
+.side-row {
+  list-style: none;
+  margin: -4px calc(-1 * var(--page-pad)) -12px;
+  padding: 4px var(--page-pad) 16px;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 112px;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: var(--page-pad);
+  scrollbar-width: none;
+}
+
+.side-row::-webkit-scrollbar { display: none; }
+
+.side-row .card { scroll-snap-align: start; }
+
+.side-row .card-title { font-size: 12px; }
+
+.side-row .card-toggle { top: 6px; right: 6px; width: 30px; height: 30px; }
+
 .card { position: relative; }
 
 .card-open {
@@ -1270,6 +1302,7 @@ p.sources:lang(my),
 .eyebrow:lang(my),
 .tag:lang(my),
 .saga-heading:lang(my),
+.side-heading:lang(my),
 .tl-jump-text:lang(my),
 .chapter-phase:lang(my),
 .detail-eyebrow:lang(my),

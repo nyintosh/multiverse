@@ -54,6 +54,7 @@ const STRINGS = {
     filterFilms: "Films",
     filterSeries: "Series",
     filterUnwatched: "Unwatched",
+    alsoInPhase: "Also in this phase",
     titlesFailed: "Couldn't load the title list (data/titles.js).",
     allCaughtUp: "You're all caught up.",
     nothingHere: "Nothing here.",
@@ -118,6 +119,7 @@ const STRINGS = {
     filterFilms: "ဇာတ်ကား",
     filterSeries: "ဇာတ်လမ်းတွဲ",
     filterUnwatched: "မကြည့်ရသေးတာ",
+    alsoInPhase: "ဒီ Phase ထဲက တခြားဟာတွေ",
     titlesFailed: "ဇာတ်ကားစာရင်း (data/titles.js) ကို ဖွင့်လို့ မရပါဘူး။",
     allCaughtUp: "အကုန် ကြည့်ပြီးသွားပြီ။",
     nothingHere: "ဒီမှာ ဘာမှ မရှိပါဘူး။",
@@ -522,6 +524,11 @@ function isShownByFilter(title) {
   return true;
 }
 
+// Films are always main; a series or special is main when a film follows straight on from it.
+function isMainTitle(title) {
+  return title.type === TYPE_FILM || title.main === true;
+}
+
 function renderWatch() {
   const panel = panels[TAB_WATCH];
   panel.replaceChildren();
@@ -553,10 +560,24 @@ function renderWatch() {
     header.append(counter);
     sectionCounters.push({ element: counter, titles: section.titles });
 
-    const grid = createElement("ul", "grid");
-    for (const title of shown) grid.append(createCard(title));
+    block.append(header);
 
-    block.append(header, grid);
+    const mainShown = shown.filter(isMainTitle);
+    if (mainShown.length > 0) {
+      const grid = createElement("ul", "grid");
+      for (const title of mainShown) grid.append(createCard(title));
+      block.append(grid);
+    }
+
+    const sideShown = shown.filter(title => !isMainTitle(title));
+    if (sideShown.length > 0) {
+      block.append(createElement("p", "side-heading", `${t("alsoInPhase")} · ${formatNumber(sideShown.length)}`));
+      const row = createElement("ul", "side-row");
+      row.setAttribute("aria-label", t("alsoInPhase"));
+      for (const title of sideShown) row.append(createCard(title));
+      block.append(row);
+    }
+
     panel.append(block);
     shownCount += shown.length;
   }
