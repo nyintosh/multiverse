@@ -810,6 +810,7 @@ button { font: inherit; color: inherit; }
   /* Extra room inside the scroll box so the watched ring and its glow aren't clipped. */
   margin: -4px -20px -12px;
   padding: 4px 20px 16px;
+  scroll-padding-inline: 20px;
   display: grid;
   grid-auto-flow: column;
   grid-auto-columns: 64px;
@@ -1134,6 +1135,24 @@ button { font: inherit; color: inherit; }
 }
 
 .detail-section-title:focus { outline: none; }
+
+/* In the details the strip always scrolls sideways, out to the dialog's edges. */
+.detail-section .strip {
+  margin: -4px -32px 4px;
+  padding: 4px 32px 12px;
+  scroll-padding-inline: 32px;
+  grid-auto-flow: column;
+  grid-template-columns: none;
+  grid-auto-columns: 80px;
+  overflow-x: auto;
+}
+
+/* The paragraph rule below outranks .side-heading, so its sizes are set again here. */
+.detail-section .side-heading {
+  margin: 20px 0 10px;
+  font-size: 12px;
+  line-height: 1.5;
+}
 
 .detail-section p {
   margin: 0 0 12px;
@@ -1511,9 +1530,16 @@ p.sources:lang(my),
 
   .detail-hook { font-size: 17px; }
 
+  .detail-section .strip {
+    margin-inline: -18px;
+    padding-inline: 18px;
+    scroll-padding-inline: 18px;
+    grid-auto-columns: 72px;
+  }
+
   .chapter { padding: 18px 16px; border-radius: 16px; }
 
-  .strip { margin: -4px -16px -12px; padding: 4px 16px 16px; }
+  .strip { margin: -4px -16px -12px; padding: 4px 16px 16px; scroll-padding-inline: 16px; }
 
   .chapter-lock-pill {
     flex-direction: column;

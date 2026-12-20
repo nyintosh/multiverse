@@ -81,6 +81,7 @@ const STRINGS = {
     phase: "Phase",
     inWorld: "In-world",
     prewatch: "What to know before watching",
+    watchFirst: "Watch first",
     spoilersComingSoon: "Recap, post-credits and easter eggs: coming soon.",
     spoilersAhead: "Spoilers ahead",
     spoilersLockText: "The recap, post-credits scenes and easter eggs unlock once you mark this as watched.",
@@ -149,6 +150,7 @@ const STRINGS = {
     phase: "Phase",
     inWorld: "ဇာတ်လမ်းထဲက ခုနှစ်",
     prewatch: "မကြည့်ခင် သိထားသင့်တာတွေ",
+    watchFirst: "အရင်ကြည့်ထားသင့်တာ",
     spoilersComingSoon: "ဇာတ်လမ်းအကျဉ်း၊ post-credits ဇာတ်ကွက်တွေနဲ့ easter egg တွေကို မကြာခင် ထည့်ပေးပါမယ်။",
     spoilersAhead: "Spoiler တွေ ပါတယ်နော်",
     spoilersLockText: "ကြည့်ပြီးကြောင်း မှတ်လိုက်ရင် ဇာတ်လမ်းအကျဉ်း၊ post-credits ဇာတ်ကွက်တွေနဲ့ easter egg တွေကို ဖတ်လို့ရပါပြီ။",
@@ -926,7 +928,7 @@ function renderDetail() {
   detailSpoilersEl = createElement("div", "detail-spoilers");
 
   const content = createElement("div", "detail-content");
-  content.append(head, hook, createPrewatchSection(PREWATCH[title.id]), detailSpoilersEl);
+  content.append(head, hook, createPrewatchSection(PREWATCH[title.id], title.watchFirst), detailSpoilersEl);
   detailEl.append(bar, hero, content);
   renderDetailSpoilers();
 }
@@ -1003,13 +1005,20 @@ function createSources(urls) {
   return sources;
 }
 
-function createPrewatchSection(prewatch) {
+function createPrewatchSection(prewatch, watchFirst) {
   const section = createSection(t("prewatch"));
   if (!prewatch) {
     section.append(createElement("p", "coming-soon", t("comingSoon")));
     return section;
   }
   for (const paragraph of prewatch.context) section.append(createElement("p", "", paragraph));
+  if (watchFirst) {
+    section.append(createElement("p", "side-heading", t("watchFirst")));
+    const strip = createElement("ul", "strip");
+    strip.setAttribute("aria-label", t("watchFirst"));
+    for (const id of watchFirst) strip.append(createStripItem(titlesById.get(id)));
+    section.append(strip);
+  }
   section.append(createSources(prewatch.sources));
   return section;
 }
