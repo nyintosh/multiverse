@@ -252,7 +252,7 @@ window.MCU_PREWATCH = {
   "guardians-of-the-galaxy-vol-2": {
     context: [
       "အရင်ကြည့်ထားသင့်တာက Guardians of the Galaxy ပါ။",
-      "ပီတာ ကွီးလ် (Peter Quill) ရဲ့ အမေက သူ့အဖေဟာ “အလင်းသက်သက်နဲ့ ဖန်ဆင်းထားတဲ့ ကောင်းကင်တမန်” ပါလို့ ပြောခဲ့တယ်။ ယွန်ဒူ (Yondu) က ကွီးလ်ကို ငယ်ငယ်လေးမှာ ကမ္ဘာကနေ ခေါ်သွားပြီး သူ့ ရက်ဗေဂျာစ် (Ravagers) အဖွဲ့ထဲမှာ မွေးစားခဲ့တယ်။ ဂရုတ် (Groot) က အဖွဲ့ကို ကယ်ရင်း သေသွားပြီး အကိုင်းလေးကနေ ကလေးအဖြစ် ပြန်ပေါက်လာတယ်။ ဂါမိုရာ (Gamora) ရဲ့ ညီမ နက်ဗျူလာ (Nebula) ကတော့ ပထမဇာတ်ကား အဆုံးမှာ လွတ်ထွက်သွားခဲ့တယ်။",
+      "ပီတာ ကွီးလ် (Peter Quill) ရဲ့ အမေက သူ့အဖေဟာ အလင်းသက်သက်နဲ့ ဖန်ဆင်းထားတဲ့ ကောင်းကင်တမန် ပါလို့ ပြောခဲ့တယ်။ ယွန်ဒူ (Yondu) က ကွီးလ်ကို ငယ်ငယ်လေးမှာ ကမ္ဘာကနေ ခေါ်သွားပြီး သူ့ ရက်ဗေဂျာစ် (Ravagers) အဖွဲ့ထဲမှာ မွေးစားခဲ့တယ်။ ဂရုတ် (Groot) က အဖွဲ့ကို ကယ်ရင်း သေသွားပြီး အကိုင်းလေးကနေ ကလေးအဖြစ် ပြန်ပေါက်လာတယ်။ ဂါမိုရာ (Gamora) ရဲ့ ညီမ နက်ဗျူလာ (Nebula) ကတော့ ပထမဇာတ်ကား အဆုံးမှာ လွတ်ထွက်သွားခဲ့တယ်။",
     ],
     sources: [
       "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
@@ -324,7 +324,7 @@ window.MCU_PREWATCH = {
   "avengers-infinity-war": {
     context: [
       "အရင်ကြည့်ထားသင့်တာက အခုထိ ထွက်ခဲ့တဲ့ ဇာတ်ကားအများစုပါ။ အရေးကြီးဆုံးတွေက The Avengers၊ Guardians of the Galaxy နဲ့ Vol. 2၊ Captain America: Civil War၊ Doctor Strange၊ Thor: Ragnarok နဲ့ Black Panther ပါ။",
-      "Civil War ပြီးတော့ အဗင်ဂျားစ် (Avengers) တွေ ကွဲသွားကြတယ်။ စတိဗ် (Steve) နဲ့ သူ့သူငယ်ချင်းတွေ ပုန်းရှောင်နေရပြီး တိုနီ (Tony) ကတော့ ကျန်ခဲ့တယ်။ လိုကီ (Loki) ကို နယူးယောက် (New York) လွှတ်ခဲ့တဲ့ သာနို့စ် (Thanos) က အင်ဖင်နတီ ကျောက်တွေ (Infinity Stones) ခြောက်လုံးကို လိုချင်နေတယ်။ အာကာသ ကျောက် (Space Stone) က တက်ဆရက် (Tesseract) ထဲမှာရှိပြီး နောက်ဆုံး အက်စ်ဂတ် (Asgard) ရဲ့ ဘဏ္ဍာတိုက်ထဲမှာ မြင်ခဲ့ရတယ်။ စိတ် ကျောက် (Mind Stone) က ဗစ်ရှင်း (Vision) ရဲ့ နဖူးမှာ ရှိတယ်။ အချိန် ကျောက် (Time Stone) ကို ဒေါက်တာ စထရိန့်ချ် (Doctor Strange) က စောင့်ထားတယ်။ စွမ်းအား ကျောက် (Power Stone) ကို ဂါဒီယန်းစ် (Guardians) တွေက ဇန်ဒါ (Xandar) ဂြိုဟ်မှာ ထားခဲ့တယ်။ အဖြစ်မှန် ကျောက် (Reality Stone) က ကော်လက်တာ (Collector) ဆီမှာ ရှိတယ်။ ဝိညာဉ် ကျောက် (Soul Stone) ဘယ်မှာလဲဆိုတာတော့ ဘယ်သူမှ မသိပါဘူး။",
+      "Civil War ပြီးတော့ အဗင်ဂျားစ် (Avengers) တွေ ကွဲသွားကြတယ်။ စတိဗ် (Steve) နဲ့ သူ့သူငယ်ချင်းတွေ ပုန်းရှောင်နေရပြီး တိုနီ (Tony) ကတော့ ကျန်ခဲ့တယ်။ လိုကီ (Loki) ကို နယူးယောက် (New York) လွှတ်ခဲ့တဲ့ သာနို့စ် (Thanos) က အင်ဖင်နတီ ကျောက်တွေ (Infinity Stones) ခြောက်လုံးကို လိုချင်နေတယ်။ အာကာသ ကျောက် (Space Stone) က တက်ဆရက် (Tesseract) ထဲမှာရှိပြီး အက်စ်ဂတ် (Asgard) မပျက်ခင် လိုကီက အက်စ်ဂတ်ရဲ့ ဘဏ္ဍာတိုက်ထဲကနေ ယူသွားခဲ့တယ်။ စိတ် ကျောက် (Mind Stone) က ဗစ်ရှင်း (Vision) ရဲ့ နဖူးမှာ ရှိတယ်။ အချိန် ကျောက် (Time Stone) ကို ဒေါက်တာ စထရိန့်ချ် (Doctor Strange) က စောင့်ထားတယ်။ စွမ်းအား ကျောက် (Power Stone) ကို ဂါဒီယန်းစ် (Guardians) တွေက ဇန်ဒါ (Xandar) ဂြိုဟ်မှာ ထားခဲ့တယ်။ အဖြစ်မှန် ကျောက် (Reality Stone) က ကော်လက်တာ (Collector) ဆီမှာ ရှိတယ်။ ဝိညာဉ် ကျောက် (Soul Stone) ဘယ်မှာလဲဆိုတာတော့ ဘယ်သူမှ မသိပါဘူး။",
     ],
     sources: [
       "https://en.wikipedia.org/wiki/Avengers:_Infinity_War",
@@ -428,7 +428,7 @@ window.MCU_PREWATCH = {
   "wandavision": {
     context: [
       "အရင်ကြည့်ထားသင့်တာက Avengers: Age of Ultron၊ Captain America: Civil War၊ Avengers: Infinity War နဲ့ Avengers: Endgame ပါ။",
-      "ဝမ်းဒါ မက်ဇီမော့ဖ် (Wanda Maximoff) ဟာ ဆိုကိုဗီးယား (Sokovia) မှာ အမွှာအစ်ကို ပီယက်ထရို (Pietro) ကို ဆုံးရှုံးခဲ့တယ်။ Civil War ပြီးလို့ ပုန်းရှောင်နေရင်း သူနဲ့ ဗစ်ရှင်း (Vision) တို့ ချစ်ကြိုက်ခဲ့ကြတယ်။ Infinity War မှာ သာနို့စ် (Thanos) က ဗစ်ရှင်းရဲ့ ခေါင်းထဲက စိတ် ကျောက် (Mind Stone) ကို ဆွဲထုတ်ပြီး သူ့ကို သတ်ခဲ့တယ်။ ပြီးတော့ ဝမ်းဒါ ဖုန်မှုန့် ဖြစ်သွားတယ်။ Endgame မှာ ဝမ်းဒါ ပြန်လာပေမဲ့ ဗစ်ရှင်း ပြန်မလာခဲ့ပါဘူး။",
+      "ဝမ်းဒါ မက်ဇီမော့ဖ် (Wanda Maximoff) ဟာ ဆိုကိုဗီးယား (Sokovia) မှာ အမွှာအစ်ကို ပီယက်ထရို (Pietro) ကို ဆုံးရှုံးခဲ့တယ်။ သူနဲ့ ဗစ်ရှင်း (Vision) တို့ ချစ်ကြိုက်ခဲ့ကြပြီး Civil War ပြီးတော့ တိတ်တိတ်ပုန်း တွေ့နေခဲ့ကြတယ်။ Infinity War မှာ သာနို့စ် (Thanos) က ဗစ်ရှင်းရဲ့ ခေါင်းထဲက စိတ် ကျောက် (Mind Stone) ကို ဆွဲထုတ်ပြီး သူ့ကို သတ်ခဲ့တယ်။ ပြီးတော့ ဝမ်းဒါ ဖုန်မှုန့် ဖြစ်သွားတယ်။ Endgame မှာ ဝမ်းဒါ ပြန်လာပေမဲ့ ဗစ်ရှင်း ပြန်မလာခဲ့ပါဘူး။",
       "ဒီမှာ အလုပ်လုပ်နေတဲ့ မော်နီကာ ရမ်ဘို (Monica Rambeau) ကို Captain Marvel မှာ ကလေးအဖြစ် ပထမဆုံး မြင်ခဲ့ရပါတယ်။",
     ],
     sources: [
@@ -553,7 +553,7 @@ window.MCU_PREWATCH = {
   "thor-love-and-thunder": {
     context: [
       "အရင်ကြည့်ထားသင့်တာက Thor: Ragnarok နဲ့ Avengers: Endgame ပါ။ ဂျိန်း ဖော်စတာ (Jane Foster) အကြောင်း သိဖို့ Thor နဲ့ Thor: The Dark World ကိုပါ ကြည့်ထားရင် ပိုနားလည်ပါမယ်။",
-      "Ragnarok မှာ ဟီလာ (Hela) က သော် (Thor) ရဲ့ တူ မျော်နီယာ (Mjolnir) ကို ချေမွခဲ့တယ်။ Endgame အဆုံးမှာ သော်က ဗယ်လ်ကီရီ (Valkyrie) ကို ကမ္ဘာပေါ်က နယူး အက်စ်ဂတ် (New Asgard) ရဲ့ ဘုရင်အဖြစ် ခန့်ပြီး ဂါဒီယန်းစ် အော့ဖ် ဒ ဂလက်ဆီ (Guardians of the Galaxy) တွေနဲ့အတူ ထွက်သွားခဲ့တယ်။ ဂျိန်းကို The Dark World ပြီးကတည်းက မမြင်ရတော့ပါဘူး။ သူနဲ့ သော် လမ်းခွဲခဲ့တာကို ဇာတ်ကားထဲမှာ မပြခဲ့ပါဘူး။",
+      "Ragnarok မှာ ဟီလာ (Hela) က သော် (Thor) ရဲ့ တူ မျော်နီယာ (Mjolnir) ကို ချေမွခဲ့တယ်။ Endgame အဆုံးမှာ သော်က ဗယ်လ်ကီရီ (Valkyrie) ကို ကမ္ဘာပေါ်က နယူး အက်စ်ဂတ် (New Asgard) ရဲ့ ဘုရင်အဖြစ် ခန့်ပြီး ဂါဒီယန်းစ် အော့ဖ် ဒ ဂလက်ဆီ (Guardians of the Galaxy) တွေနဲ့အတူ ထွက်သွားခဲ့တယ်။ ဂျိန်းကို The Dark World ပြီးကတည်းက ပစ္စုပ္ပန်ကာလမှာ မမြင်ရတော့ပါဘူး။ သူနဲ့ သော် လမ်းခွဲခဲ့တာကို ဇာတ်ကားထဲမှာ မပြခဲ့ပါဘူး။",
     ],
     sources: [
       "https://en.wikipedia.org/wiki/Thor:_Ragnarok",
@@ -808,17 +808,19 @@ window.MCU_PREWATCH = {
   "daredevil-born-again-season-2": {
     context: [
       "အရင်ကြည့်ထားသင့်တာက Daredevil: Born Again ရာသီ ၁ ပါ။ Jessica Jones ရာသီ ၁ ကိုပါ ကြည့်ထားရင် ပိုနားလည်ပါမယ်။",
-      "ဘူးလ်ဇ်အိုင်း (Bullseye) ဒက်စ် (Dex) က ဖော့ဂီ နယ်လ်ဆင် (Foggy Nelson) ကို သတ်ခဲ့ပြီး အဲဒီအတွက် ဗနက်ဆာ ဖစ်စ်ခ် (Vanessa Fisk) က ငွေပေးခဲ့တာကို မတ် (Matt) သိသွားခဲ့တယ်။ မြို့တော်ဝန် ဖစ်စ်ခ် (Mayor Fisk) က မြို့ရဲ့ လျှပ်စစ်မီးကို ဖြတ်ပြီး စစ်အုပ်ချုပ်ရေး ကြေညာကာ ဗီဂျီလန်တီ (vigilante) တွေကို ရက်ဒ် ဟုခ် (Red Hook) မှာ ဖမ်းချုပ်ထားခဲ့တယ်။ ဖရန့်ခ် ကာဆယ်လ် (Frank Castle) လည်း ပါတယ်။ post-credits ဇာတ်ကွက်မှာ ဖရန့်ခ် ထွက်ပြေးလွတ်မြောက်သွားခဲ့တယ်။ မတ်ကတော့ ပြန်တိုက်ဖို့ ရိုးသားတဲ့ ရဲတွေကို စုနေပါတယ်။",
+      "ဘူးလ်ဇ်အိုင်း (Bullseye) ဒက်စ် (Dex) က ဖော့ဂီ နယ်လ်ဆင် (Foggy Nelson) ကို သတ်ခဲ့ပြီး အဲဒါကို ဗနက်ဆာ ဖစ်စ်ခ် (Vanessa Fisk) က ခိုင်းခဲ့တာကို မတ် (Matt) သိသွားခဲ့တယ်။ မြို့တော်ဝန် ဖစ်စ်ခ် (Mayor Fisk) က မြို့ရဲ့ လျှပ်စစ်မီးကို ဖြတ်ပြီး စစ်အုပ်ချုပ်ရေး ကြေညာကာ ဗီဂျီလန်တီ (vigilante) တွေကို ရက်ဒ် ဟုခ် (Red Hook) မှာ ဖမ်းချုပ်ထားခဲ့တယ်။ ဖရန့်ခ် ကာဆယ်လ် (Frank Castle) လည်း ပါတယ်။ mid-credits ဇာတ်ကွက်မှာ ဖရန့်ခ်က အစောင့်တစ်ယောက်ကို သတ်ပြီး ထွက်ပြေးတော့မယ့်ပုံ ဖြစ်နေတယ်။ မတ်ကတော့ ပြန်တိုက်ဖို့ ရိုးသားတဲ့ ရဲတွေကို စုနေပါတယ်။",
     ],
     sources: [
       "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_1",
       "https://www.tvline.com/recaps/daredevil-born-again-finale-matt-forms-army-karen-returns-1235435773/",
+      "https://nerdist.com/article/daredevil-born-again-post-credits-scene-season-one-punisher-escape/",
+      "https://tvline.com/casting-news/daredevil-born-again-krysten-ritter-jessica-jones-season-2-1235449463",
     ],
   },
   "the-punisher-one-last-kill": {
     context: [
       "အရင်ကြည့်ထားသင့်တာက The Punisher ရာသီ ၁ နဲ့ ၂ နဲ့ Daredevil: Born Again ပါ။",
-      "ဖရန့်ခ် ကာဆယ်လ် (Frank Castle) ရဲ့ ဇနီးနဲ့ ကလေးတွေက ပန်းခြံထဲမှာ ဂိုဏ်းတွေ ပစ်ခတ်ကြတဲ့ကြားမှာ ညပ်ပြီး သေဆုံးခဲ့ကြတယ်။ ကာရင် ပေ့ချ် (Karen Page) နဲ့ စစ်တပ်က သူငယ်ချင်း ကားတစ်စ် ဟွိုင်းလ် (Curtis Hoyle) တို့က သူနဲ့ အရင်းနှီးဆုံး လူတွေပါ။ Born Again မှာ ဖရန့်ခ်က ရက်ဒ် ဟုခ် (Red Hook) က မြို့တော်ဝန် ဖစ်စ်ခ် (Mayor Fisk) ရဲ့ ထောင်ကနေ ထွက်ပြေးခဲ့တယ်။",
+      "ဖရန့်ခ် ကာဆယ်လ် (Frank Castle) ရဲ့ ဇနီးနဲ့ ကလေးတွေက ပန်းခြံထဲမှာ ဂိုဏ်းတွေ ပစ်ခတ်ကြတဲ့ကြားမှာ ညပ်ပြီး သေဆုံးခဲ့ကြတယ်။ ကာရင် ပေ့ချ် (Karen Page) နဲ့ စစ်တပ်က သူငယ်ချင်း ကားတစ်စ် ဟွိုင်းလ် (Curtis Hoyle) တို့က သူနဲ့ အရင်းနှီးဆုံး လူတွေပါ။ Born Again အဆုံးမှာ ဖရန့်ခ်ဟာ ရက်ဒ် ဟုခ် (Red Hook) က မြို့တော်ဝန် ဖစ်စ်ခ် (Mayor Fisk) ရဲ့ ထောင်ထဲမှာ အလှောင်ခံထားရပြီး ထွက်ပြေးတော့မယ့်ပုံ ဖြစ်နေတယ်။",
     ],
     sources: [
       "https://en.wikipedia.org/wiki/The_Punisher_season_1",
@@ -834,6 +836,7 @@ window.MCU_PREWATCH = {
     sources: [
       "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home",
       "https://www.vox.com/22841923/spider-man-no-way-home-ending-aunt-may-avengers-explained",
+      "https://tvline.com/casting-news/spider-man-brand-new-day-jon-bernthal-cast-the-punisher-1235465999",
     ],
   },
   "visionquest": {

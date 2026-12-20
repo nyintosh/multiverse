@@ -252,7 +252,7 @@ window.MCU_PREWATCH = {
   "guardians-of-the-galaxy-vol-2": {
     context: [
       "Watch first: Guardians of the Galaxy.",
-      "Peter Quill's mother told him his father was \"an angel made of pure light\". Yondu took Quill from Earth as a boy and raised him in his crew of Ravagers. Groot died saving the team and grew back from a cutting as a baby. Gamora's sister Nebula got away at the end of the first film.",
+      "Peter Quill's mother told him his father was an angel made of pure light. Yondu took Quill from Earth as a boy and raised him in his crew of Ravagers. Groot died saving the team and grew back from a cutting as a baby. Gamora's sister Nebula got away at the end of the first film.",
     ],
     sources: [
       "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
@@ -324,7 +324,7 @@ window.MCU_PREWATCH = {
   "avengers-infinity-war": {
     context: [
       "Watch first: most of the films so far. The most important are The Avengers, Guardians of the Galaxy and Vol. 2, Captain America: Civil War, Doctor Strange, Thor: Ragnarok and Black Panther.",
-      "The Avengers split up after Civil War: Steve and his friends are on the run, while Tony stayed. Thanos, who sent Loki to New York, wants the six Infinity Stones. The Tesseract holds the Space Stone, last seen in Asgard's vault. Vision has the Mind Stone in his forehead. Doctor Strange guards the Time Stone. The Guardians left the Power Stone on the planet Xandar. The Collector has the Reality Stone. Nobody knows where the Soul Stone is.",
+      "The Avengers split up after Civil War: Steve and his friends are on the run, while Tony stayed. Thanos, who sent Loki to New York, wants the six Infinity Stones. The Tesseract holds the Space Stone, and Loki took it from Asgard's vault before Asgard fell. Vision has the Mind Stone in his forehead. Doctor Strange guards the Time Stone. The Guardians left the Power Stone on the planet Xandar. The Collector has the Reality Stone. Nobody knows where the Soul Stone is.",
     ],
     sources: [
       "https://en.wikipedia.org/wiki/Avengers:_Infinity_War",
@@ -428,7 +428,7 @@ window.MCU_PREWATCH = {
   "wandavision": {
     context: [
       "Watch first: Avengers: Age of Ultron, Captain America: Civil War, Avengers: Infinity War and Avengers: Endgame.",
-      "Wanda Maximoff lost her twin brother Pietro in Sokovia. She and Vision fell in love while on the run after Civil War. In Infinity War, Thanos tore the Mind Stone out of Vision's head and killed him, and then Wanda turned to dust. She came back in Endgame, but Vision did not.",
+      "Wanda Maximoff lost her twin brother Pietro in Sokovia. She and Vision fell in love and kept meeting in secret after Civil War. In Infinity War, Thanos tore the Mind Stone out of Vision's head and killed him, and then Wanda turned to dust. She came back in Endgame, but Vision did not.",
       "Monica Rambeau, who works here, first appeared as a child in Captain Marvel.",
     ],
     sources: [
@@ -553,7 +553,7 @@ window.MCU_PREWATCH = {
   "thor-love-and-thunder": {
     context: [
       "Watch first: Thor: Ragnarok and Avengers: Endgame. Thor and Thor: The Dark World help with Jane Foster.",
-      "Hela crushed Thor's hammer Mjolnir in Ragnarok. At the end of Endgame, Thor made Valkyrie king of New Asgard on Earth and left with the Guardians of the Galaxy. Jane Foster hasn't been seen since The Dark World. She and Thor broke up off screen.",
+      "Hela crushed Thor's hammer Mjolnir in Ragnarok. At the end of Endgame, Thor made Valkyrie king of New Asgard on Earth and left with the Guardians of the Galaxy. Jane Foster hasn't been seen in the present day since The Dark World. She and Thor broke up off screen.",
     ],
     sources: [
       "https://en.wikipedia.org/wiki/Thor:_Ragnarok",
@@ -808,17 +808,19 @@ window.MCU_PREWATCH = {
   "daredevil-born-again-season-2": {
     context: [
       "Watch first: Daredevil: Born Again Season 1. Jessica Jones Season 1 helps.",
-      "Bullseye (Dex) killed Foggy Nelson, and Matt learned that Vanessa Fisk paid him to do it. Mayor Fisk cut the city's power, declared martial law and locked up vigilantes at Red Hook, Frank Castle among them. After the credits, Frank broke out. Matt is gathering honest cops to fight back.",
+      "Bullseye (Dex) killed Foggy Nelson, and Matt learned that Vanessa Fisk had ordered it. Mayor Fisk cut the city's power, declared martial law and locked up vigilantes at Red Hook, Frank Castle among them. In a scene during the credits, Frank kills a guard there and looks set to break out. Matt is gathering honest cops to fight back.",
     ],
     sources: [
       "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_1",
       "https://www.tvline.com/recaps/daredevil-born-again-finale-matt-forms-army-karen-returns-1235435773/",
+      "https://nerdist.com/article/daredevil-born-again-post-credits-scene-season-one-punisher-escape/",
+      "https://tvline.com/casting-news/daredevil-born-again-krysten-ritter-jessica-jones-season-2-1235449463",
     ],
   },
   "the-punisher-one-last-kill": {
     context: [
       "Watch first: The Punisher Seasons 1 and 2 and Daredevil: Born Again.",
-      "Frank Castle's wife and children were killed when they were caught in a gang shootout in a park. Karen Page and army friend Curtis Hoyle are the people closest to him. In Born Again, Frank broke out of Mayor Fisk's prison at Red Hook.",
+      "Frank Castle's wife and children were killed when they were caught in a gang shootout in a park. Karen Page and army friend Curtis Hoyle are the people closest to him. Born Again left Frank caged in Mayor Fisk's prison at Red Hook, about to break out.",
     ],
     sources: [
       "https://en.wikipedia.org/wiki/The_Punisher_season_1",
@@ -834,6 +836,7 @@ window.MCU_PREWATCH = {
     sources: [
       "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home",
       "https://www.vox.com/22841923/spider-man-no-way-home-ending-aunt-may-avengers-explained",
+      "https://tvline.com/casting-news/spider-man-brand-new-day-jon-bernthal-cast-the-punisher-1235465999",
     ],
   },
   "visionquest": {
