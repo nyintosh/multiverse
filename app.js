@@ -46,6 +46,8 @@ const STRINGS = {
     language: "Language",
     views: "Views",
     filterTitles: "Filter titles",
+    searchTitles: "Search titles",
+    clearSearch: "Clear search",
     progressLabel: "Watched",
     close: "Close",
     aboutTitle: "About Multiverse",
@@ -111,6 +113,8 @@ const STRINGS = {
     language: "ဘာသာစကား",
     views: "ကြည့်ပုံ",
     filterTitles: "ဇာတ်ကားနဲ့ ဇာတ်လမ်းတွဲတွေကို ရွေးပြမယ်",
+    searchTitles: "ဇာတ်ကားနဲ့ ဇာတ်လမ်းတွဲ ရှာမယ်",
+    clearSearch: "ရှာထားတာကို ဖျက်မယ်",
     progressLabel: "ကြည့်ပြီးပြီ",
     close: "ပိတ်မယ်",
     aboutTitle: "Multiverse အကြောင်း",
@@ -219,6 +223,7 @@ const ICON_CHECK = "M5 12.5l4.5 4.5L19 7.5";
 const ICON_CLOSE = "M6 6l12 12M18 6L6 18";
 
 const titlesById = new Map(TITLES.map(title => [title.id, title]));
+const titleSearchKeys = new Map(TITLES.map(title => [title.id, searchKey(title.title)]));
 const watched = loadWatched();
 const watchSections = buildWatchSections();
 const revealedChapters = new Set();
@@ -240,6 +245,10 @@ const tabsEl = document.getElementById("tabs");
 const filtersEl = document.getElementById("filters");
 const detailEl = document.getElementById("detail");
 const aboutEl = document.getElementById("about");
+const searchEl = document.getElementById("search");
+const searchInputEl = document.getElementById("search-input");
+const searchClearEl = document.getElementById("search-clear");
+const searchResultsEl = document.getElementById("search-results");
 const panels = {
   [TAB_WATCH]: document.getElementById("panel-watch"),
   [TAB_TIMELINE]: document.getElementById("panel-timeline"),
@@ -312,6 +321,16 @@ function setInText(year) {
 function chapterLockText(unwatched) {
   if (language === LANG_MY) return `မကြည့်ရသေးတာ ${formatNumber(unwatched)} ခုရဲ့ spoiler တွေ ပါတယ်`;
   return `Contains spoilers for ${unwatched} unwatched ${unwatched === 1 ? "title" : "titles"}`;
+}
+
+function titleCountText(count) {
+  if (language === LANG_MY) return `${formatNumber(count)} ခု`;
+  return `${count} ${count === 1 ? "title" : "titles"}`;
+}
+
+function noMatchesText(query) {
+  if (language === LANG_MY) return `“${query}” နဲ့ ကိုက်တာ မရှိပါဘူး။`;
+  return `No titles match “${query}”.`;
 }
 
 function posterAlt(title) {
@@ -815,6 +834,45 @@ function updateChapterLocks() {
   }
 }
 
+// Case, accents, spaces and punctuation don't count, so "spiderman" finds Spider-Man.
+function searchKey(text) {
+  return text.toLowerCase().normalize("NFKD").replace(/[^\p{L}\p{N}]/gu, "");
+}
+
+function renderSearchResults() {
+  const query = searchInputEl.value;
+  const key = searchKey(query);
+  const found = key === "" ? TITLES : TITLES.filter(title => titleSearchKeys.get(title.id).includes(key));
+  searchClearEl.hidden = query === "";
+  searchResultsEl.replaceChildren();
+
+  if (found.length === 0) {
+    searchResultsEl.append(createElement("p", "empty", noMatchesText(query.trim())));
+    return;
+  }
+  if (key !== "") searchResultsEl.append(createElement("p", "search-count", titleCountText(found.length)));
+  const list = createElement("ul", "results");
+  for (const title of found) list.append(createSearchResult(title));
+  searchResultsEl.append(list);
+}
+
+function createSearchResult(title) {
+  const row = createElement("li", "result");
+  row.dataset.id = title.id;
+  row.classList.toggle("is-watched", watched.has(title.id));
+
+  const open = createElement("button", "tl-open");
+  open.type = "button";
+  open.addEventListener("click", () => openDetail(title.id));
+  const text = createElement("span", "tl-text");
+  text.append(createElement("span", "tl-title", title.title));
+  text.append(createElement("span", "tl-sub", `${formatNumber(title.year)} · ${dataText("types", title.type)} · ${phaseText(title)}`));
+  open.append(createPoster(title), text);
+
+  row.append(open, createWatchToggle(title, "row-toggle"));
+  return row;
+}
+
 function openDetail(id) {
   detailTitleId = id;
   detailRevealed = false;
@@ -1022,6 +1080,32 @@ detailEl.addEventListener("close", () => {
 
 document.getElementById("about-open").addEventListener("click", () => aboutEl.showModal());
 
+document.getElementById("search-open").addEventListener("click", () => {
+  searchEl.showModal();
+  searchInputEl.focus();
+});
+document.getElementById("search-close").addEventListener("click", () => searchEl.close());
+searchEl.addEventListener("click", event => {
+  if (event.target === searchEl) searchEl.close();
+});
+searchInputEl.addEventListener("input", renderSearchResults);
+// Safari uses up Escape in a search field, even an empty one, so the dialog never closes; Escape clears first, then closes.
+searchInputEl.addEventListener("keydown", event => {
+  if (event.key !== "Escape") return;
+  event.preventDefault();
+  if (searchInputEl.value === "") {
+    searchEl.close();
+    return;
+  }
+  searchInputEl.value = "";
+  renderSearchResults();
+});
+searchClearEl.addEventListener("click", () => {
+  searchInputEl.value = "";
+  renderSearchResults();
+  searchInputEl.focus();
+});
+
 aboutEl.addEventListener("click", event => {
   if (event.target === aboutEl) aboutEl.close();
 });
@@ -1041,6 +1125,12 @@ function renderStaticText() {
   document.getElementById("toolbar").setAttribute("aria-label", t("views"));
   tabsEl.setAttribute("aria-label", t("views"));
   filtersEl.setAttribute("aria-label", t("filterTitles"));
+  document.getElementById("search-open").setAttribute("aria-label", t("searchTitles"));
+  searchEl.setAttribute("aria-label", t("searchTitles"));
+  searchInputEl.placeholder = t("searchTitles");
+  searchInputEl.setAttribute("aria-label", t("searchTitles"));
+  searchClearEl.setAttribute("aria-label", t("clearSearch"));
+  document.getElementById("search-close").setAttribute("aria-label", t("close"));
   document.getElementById("about-close").setAttribute("aria-label", t("close"));
   document.getElementById("about-title").textContent = t("aboutTitle");
   document.getElementById("about-fan").textContent = t("fanProject");
@@ -1071,6 +1161,7 @@ function start() {
   renderWatch();
   renderTimeline();
   renderStory();
+  renderSearchResults();
   selectTab(TAB_WATCH, false);
 }
 

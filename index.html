@@ -49,7 +49,12 @@
 
 <nav class="toolbar" id="toolbar" aria-label="Views">
   <div class="toolbar-inner">
-    <div class="tabs" id="tabs" role="tablist" aria-label="Views"></div>
+    <div class="toolbar-row">
+      <div class="tabs" id="tabs" role="tablist" aria-label="Views"></div>
+      <button class="search-open" id="search-open" type="button" aria-label="Search titles">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14zM20 20l-4-4"/></svg>
+      </button>
+    </div>
     <div class="filters" id="filters" role="group" aria-label="Filter titles"></div>
   </div>
 </nav>
@@ -72,6 +77,22 @@
     <img src="assets/tmdb-logo.svg" alt="The Movie Database (TMDB)" width="108" height="14">
   </a>
   <p id="tmdb-notice" lang="en">This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.</p>
+</dialog>
+
+<dialog class="detail search" id="search" aria-label="Search titles">
+  <div class="search-head">
+    <div class="search-field" role="search">
+      <svg class="icon search-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14zM20 20l-4-4"/></svg>
+      <input class="search-input" id="search-input" type="search" placeholder="Search titles" aria-label="Search titles" autocomplete="off" spellcheck="false">
+      <button class="search-clear" id="search-clear" type="button" aria-label="Clear search" hidden>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <button class="detail-close search-close" id="search-close" type="button" aria-label="Close">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="search-results" id="search-results"></div>
 </dialog>
 
 <dialog class="detail" id="detail" aria-labelledby="detail-title"></dialog>

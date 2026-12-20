@@ -201,6 +201,32 @@ button { font: inherit; color: inherit; }
   border: 1px solid var(--line);
 }
 
+.toolbar-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.toolbar-row .tabs { flex: 1; }
+
+.search-open {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface-2);
+  color: var(--muted);
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.search-open:hover { color: var(--text); border-color: var(--line-strong); }
+
 .tab {
   flex: 1;
   min-height: 36px;
@@ -1183,6 +1209,121 @@ p.sources {
 
 .egg p { margin: 8px 0 0; }
 
+/* Search dialog */
+
+.search[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.search-head {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: max(14px, env(safe-area-inset-top)) 16px 14px;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.search-field {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 13px;
+  width: 16px;
+  height: 16px;
+  color: var(--faint);
+  pointer-events: none;
+}
+
+.search-input {
+  width: 100%;
+  min-height: 42px;
+  padding: 6px 42px 6px 38px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  font-size: 16px;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.search-input::placeholder { color: var(--faint); }
+
+.search-input:focus-visible {
+  outline: none;
+  border-color: var(--accent-text);
+}
+
+/* Firefox draws no clear button of its own, so every browser gets ours. */
+.search-input::-webkit-search-cancel-button { display: none; }
+
+.search-clear {
+  position: absolute;
+  right: 6px;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--surface-3);
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.search-clear:hover { color: var(--text); }
+
+.search-clear .icon { width: 14px; height: 14px; }
+
+.search-close {
+  flex: none;
+  margin: 0;
+  border-color: var(--line-strong);
+  background: var(--surface-2);
+  color: var(--text);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.search-close:hover { background: var(--surface-3); }
+
+.search-results {
+  flex: 1 0 auto;
+  padding: 0 16px calc(24px + env(safe-area-inset-bottom));
+}
+
+.search-count {
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.results {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.result { position: relative; }
+
+.result .poster img { opacity: 0.4; filter: grayscale(1); }
+.result.is-watched .poster img { opacity: 1; filter: none; }
+
 /* About */
 
 .about-link {
@@ -1415,8 +1556,13 @@ p.sources:lang(my),
     justify-content: space-between;
   }
 
-  .tabs { flex: none; }
+  .toolbar-row .tabs { flex: none; }
   .tab { flex: none; min-width: 108px; }
+
+  .search {
+    width: min(640px, calc(100% - 48px));
+    height: min(680px, calc(100dvh - 48px));
+  }
 
   .grid {
     grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
