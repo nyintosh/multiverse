@@ -50,6 +50,7 @@ const STRINGS = {
     clearSearch: "Clear search",
     progressLabel: "Watched",
     close: "Close",
+    back: "Back",
     aboutTitle: "About Multiverse",
     fanProject: "Unofficial fan project. Not affiliated with or endorsed by Marvel or Disney.",
     tabWatch: "Watch",
@@ -118,6 +119,7 @@ const STRINGS = {
     clearSearch: "ရှာထားတာကို ဖျက်မယ်",
     progressLabel: "ကြည့်ပြီးပြီ",
     close: "ပိတ်မယ်",
+    back: "နောက်ပြန်သွားမယ်",
     aboutTitle: "Multiverse အကြောင်း",
     fanProject: "ပရိသတ်တစ်ယောက် လုပ်ထားတာဖြစ်ပြီး တရားဝင် မဟုတ်ပါဘူး။ Marvel ဒါမှမဟုတ် Disney နဲ့ မသက်ဆိုင်သလို သူတို့ရဲ့ ထောက်ခံချက်လည်း မရှိပါဘူး။",
     tmdbNotice: "ဒီဝက်ဘ်ဆိုက်က TMDB နဲ့ TMDB API တွေကို သုံးထားပေမဲ့ TMDB က ထောက်ခံထားတာ၊ အသိအမှတ်ပြုထားတာ ဒါမှမဟုတ် ခွင့်ပြုထားတာ မဟုတ်ပါဘူး။",
@@ -223,6 +225,7 @@ const MONTHS_MY = ["ဇန်နဝါရီ", "ဖေဖော်ဝါရီ",
 const SVG_NS = "http://www.w3.org/2000/svg";
 const ICON_CHECK = "M5 12.5l4.5 4.5L19 7.5";
 const ICON_CLOSE = "M6 6l12 12M18 6L6 18";
+const ICON_BACK = "M15 5l-7 7 7 7";
 
 const titlesById = new Map(TITLES.map(title => [title.id, title]));
 const titleSearchKeys = new Map(TITLES.map(title => [title.id, searchKey(title.title)]));
@@ -875,12 +878,24 @@ function createSearchResult(title) {
   return row;
 }
 
+// Each title opened gets a history entry, so the back button, the browser's back and a phone's back gesture all return to the title before it.
+// depth counts the titles opened since the dialog opened; scrollTop is where the reader was when they left that title.
 function openDetail(id) {
+  let depth = 1;
+  if (detailEl.open && history.state && history.state.detailId) {
+    history.replaceState({ ...history.state, scrollTop: detailEl.scrollTop }, "");
+    depth = history.state.depth + 1;
+  }
+  history.pushState({ detailId: id, depth, scrollTop: 0 }, "");
+  showDetail(id, 0);
+}
+
+function showDetail(id, scrollTop) {
   detailTitleId = id;
   detailRevealed = false;
   renderDetail();
   if (!detailEl.open) detailEl.showModal();
-  detailEl.scrollTop = 0;
+  detailEl.scrollTop = scrollTop;
 }
 
 function renderDetail() {
@@ -895,6 +910,14 @@ function renderDetail() {
   closeButton.setAttribute("aria-label", t("close"));
   closeButton.append(createIcon(ICON_CLOSE));
   closeButton.addEventListener("click", () => detailEl.close());
+  if (history.state && history.state.depth > 1) {
+    const backButton = createElement("button", "detail-close detail-back");
+    backButton.type = "button";
+    backButton.setAttribute("aria-label", t("back"));
+    backButton.append(createIcon(ICON_BACK));
+    backButton.addEventListener("click", () => history.back());
+    bar.append(backButton);
+  }
   bar.append(closeButton);
 
   const hero = createElement("div", "detail-hero");
@@ -1082,10 +1105,29 @@ detailEl.addEventListener("click", event => {
   if (event.target === detailEl) detailEl.close();
 });
 
+// Escape and a phone's back gesture step back one title; at the first one, going back closes the dialog.
+detailEl.addEventListener("cancel", event => {
+  // Chrome lets a page hold back a close request only once per user action; after that the dialog closes and the close handler unwinds history.
+  if (!event.cancelable || !history.state || !history.state.detailId) return;
+  event.preventDefault();
+  history.back();
+});
+
+// Closing leaves every title's history entry behind at once, so the next back leaves the dialog's titles alone.
 detailEl.addEventListener("close", () => {
   detailTitleId = null;
   detailSpoilersEl = null;
+  if (history.state && history.state.detailId) history.go(-history.state.depth);
 });
+
+window.addEventListener("popstate", event => {
+  const state = event.state;
+  if (state && state.detailId) showDetail(state.detailId, state.scrollTop);
+  else if (detailEl.open) detailEl.close();
+});
+
+// A reload starts with the dialog closed, so the entry it reloaded on no longer stands for an open title.
+if (history.state && history.state.detailId) history.replaceState(null, "");
 
 document.getElementById("about-open").addEventListener("click", () => aboutEl.showModal());
 

@@ -976,6 +976,8 @@ button { font: inherit; color: inherit; }
 
 .detail-close:hover { background: rgba(8, 8, 14, 0.96); }
 
+.detail-back { margin-right: auto; }
+
 .detail-toggle[aria-pressed="true"] .label-unwatched,
 .detail-toggle[aria-pressed="false"] .label-watched { display: none; }
 
