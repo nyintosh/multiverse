@@ -1,72 +1,94 @@
+@font-face {
+  font-family: "Noto Sans Myanmar";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/noto-sans-myanmar/noto-sans-myanmar-400-myanmar.woff2") format("woff2");
+  unicode-range: U+1000-109F, U+200C-200D, U+25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+116D0-116E3;
+}
+
+@font-face {
+  font-family: "Noto Sans Myanmar";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/noto-sans-myanmar/noto-sans-myanmar-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Noto Sans Myanmar";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/noto-sans-myanmar/noto-sans-myanmar-700-myanmar.woff2") format("woff2");
+  unicode-range: U+1000-109F, U+200C-200D, U+25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+116D0-116E3;
+}
+
+@font-face {
+  font-family: "Noto Sans Myanmar";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/noto-sans-myanmar/noto-sans-myanmar-700-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Sora";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("assets/fonts/sora/sora-400-700-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Unbounded";
+  font-style: normal;
+  font-weight: 500 800;
+  font-display: swap;
+  src: url("assets/fonts/unbounded/unbounded-500-800-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
-  color-scheme: dark light;
-  --bg: #07070c;
-  --glow-red: rgba(232, 57, 74, 0.24);
-  --glow-violet: rgba(120, 92, 255, 0.2);
-  --surface: #11111a;
-  --surface-2: #191924;
-  --surface-3: #262636;
-  --text: #f4f4f8;
-  --muted: #a0a0b4;
-  --faint: #7a7a94;
-  --line: rgba(255, 255, 255, 0.08);
-  --line-strong: rgba(255, 255, 255, 0.18);
-  --accent: #e8394a;
-  --accent-text: #ff6b78;
-  --accent-soft: rgba(232, 57, 74, 0.16);
-  --violet: #8b6dff;
-  --violet-text: #b7a5ff;
-  --violet-soft: rgba(139, 109, 255, 0.16);
+  color-scheme: dark;
+  --bg: #050813;
+  --glow-red: rgba(242, 196, 109, 0.12);
+  --glow-violet: rgba(127, 212, 255, 0.16);
+  --surface: #0b1122;
+  --surface-2: #111a30;
+  --surface-3: #1b2642;
+  --text: #eef2ff;
+  --muted: #a3afd0;
+  --faint: #8590b3;
+  --line: rgba(160, 190, 255, 0.1);
+  --line-strong: rgba(160, 190, 255, 0.24);
+  --accent: #f2c46d;
+  --accent-text: #ffd88a;
+  --accent-soft: rgba(242, 196, 109, 0.14);
+  --violet: #7fd4ff;
+  --violet-text: #a8e3ff;
+  --violet-soft: rgba(127, 212, 255, 0.14);
   --amber: #f5a524;
   --amber-text: #ffc061;
   --amber-soft: rgba(245, 165, 36, 0.1);
-  /* Filled buttons under white text; the brighter accent falls short of 4.5 contrast. */
-  --accent-fill: #d42a3c;
-  --on-accent: #ffffff;
-  --wordmark: linear-gradient(100deg, #ffffff 0%, #ffd4d8 30%, #ff5464 58%, #8b6dff 100%);
-  --toolbar-bg: rgba(7, 7, 12, 0.74);
-  --tab-selected: #2c2c3e;
-  --poster-bg: linear-gradient(160deg, #1f1f2c, #0f0f17);
+  --accent-fill: #f2c46d;
+  --on-accent: #191204;
+  --wordmark: linear-gradient(100deg, #ffffff 0%, #cdeeff 35%, #7fd4ff 60%, #f2c46d 100%);
+  --toolbar-bg: rgba(5, 8, 19, 0.8);
+  --tab-selected: #1f2b4a;
+  --poster-bg: linear-gradient(160deg, #16213d, #0a1022);
   --overlay-toggle: rgba(8, 8, 14, 0.55);
   --shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
   --shadow-poster: 0 10px 28px rgba(0, 0, 0, 0.45);
-  --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --radius: 16px;
-  --radius-sm: 10px;
+  --font: "Sora", "Noto Sans Myanmar", ui-sans-serif, -apple-system, sans-serif;
+  --display: "Unbounded", "Noto Sans Myanmar", ui-sans-serif, -apple-system, sans-serif;
+  --radius: 18px;
+  --radius-sm: 12px;
   --page-pad: 16px;
   --max: 1280px;
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    --bg: #f6f5f8;
-    --glow-red: rgba(232, 57, 74, 0.14);
-    --glow-violet: rgba(120, 92, 255, 0.12);
-    --surface: #ffffff;
-    --surface-2: #efeef3;
-    --surface-3: #e3e1ea;
-    --text: #15151d;
-    --muted: #5c5c70;
-    --faint: #6a6a80;
-    --line: rgba(20, 20, 40, 0.09);
-    --line-strong: rgba(20, 20, 40, 0.18);
-    --accent: #d42a3c;
-    --accent-text: #c01f31;
-    --accent-soft: rgba(212, 42, 60, 0.1);
-    --violet: #6a4ff0;
-    --violet-text: #5a3fe0;
-    --violet-soft: rgba(106, 79, 240, 0.1);
-    --amber: #d98a00;
-    --amber-text: #9a5c00;
-    --amber-soft: rgba(217, 138, 0, 0.1);
-    --wordmark: linear-gradient(100deg, #15151d 0%, #3a1d2a 30%, #d42a3c 60%, #6a4ff0 100%);
-    --toolbar-bg: rgba(246, 245, 248, 0.82);
-    --tab-selected: #ffffff;
-    --poster-bg: linear-gradient(160deg, #e6e4ed, #d6d3df);
-    --overlay-toggle: rgba(10, 10, 18, 0.45);
-    --shadow: 0 20px 60px rgba(20, 20, 40, 0.18);
-    --shadow-poster: 0 8px 22px rgba(20, 20, 40, 0.16);
-  }
 }
 
 * { box-sizing: border-box; }
@@ -75,11 +97,30 @@ html { -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0;
-  background: var(--bg);
+  background: radial-gradient(1200px 700px at 50% -10%, #0d1734, var(--bg) 70%) var(--bg);
   color: var(--text);
   font: 15px/1.5 var(--font);
   -webkit-font-smoothing: antialiased;
 }
+
+/* A still star field: three tiled layers of single-pixel stars at different spacings. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    radial-gradient(1px 1px at 20px 30px, rgba(255, 255, 255, 0.7), transparent 60%),
+    radial-gradient(1px 1px at 140px 90px, rgba(205, 238, 255, 0.55), transparent 60%),
+    radial-gradient(1.5px 1.5px at 260px 200px, rgba(255, 233, 190, 0.6), transparent 60%),
+    radial-gradient(1px 1px at 90px 260px, rgba(255, 255, 255, 0.4), transparent 60%),
+    radial-gradient(1px 1px at 330px 40px, rgba(255, 255, 255, 0.45), transparent 60%);
+  background-size: 360px 300px, 360px 300px, 420px 340px, 280px 320px, 400px 260px;
+}
+
+/* Myanmar text takes the body face on every element; the display face rules below still win where they are set. */
+:lang(my) { font-family: var(--font); }
 
 body:has(dialog[open]) { overflow: hidden; }
 
@@ -124,7 +165,7 @@ button { font: inherit; color: inherit; }
 
 .eyebrow {
   margin: 0 0 4px;
-  color: var(--muted);
+  color: var(--violet-text);
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.16em;
@@ -134,10 +175,11 @@ button { font: inherit; color: inherit; }
 
 .wordmark {
   margin: 0;
+  font-family: var(--display);
   font-size: clamp(44px, 11vw, 104px);
-  font-weight: 850;
+  font-weight: 800;
   line-height: 0.95;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.02em;
   background: var(--wordmark);
   -webkit-background-clip: text;
   background-clip: text;
@@ -235,8 +277,10 @@ button { font: inherit; color: inherit; }
   border-radius: 999px;
   background: transparent;
   color: var(--muted);
-  font-size: 14px;
-  font-weight: 600;
+  font-family: var(--display);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
   white-space: nowrap;
   cursor: pointer;
   transition: background-color 0.2s, color 0.2s;
@@ -247,7 +291,7 @@ button { font: inherit; color: inherit; }
 .tab[aria-selected="true"] {
   background: var(--tab-selected);
   color: var(--text);
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  box-shadow: inset 0 0 0 1px var(--line-strong);
 }
 
 .filters {
@@ -270,8 +314,10 @@ button { font: inherit; color: inherit; }
   border-radius: 999px;
   background: transparent;
   color: var(--muted);
+  font-family: var(--display);
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 500;
+  letter-spacing: 0.02em;
   cursor: pointer;
   transition: background-color 0.2s, color 0.2s, border-color 0.2s;
 }
@@ -279,9 +325,9 @@ button { font: inherit; color: inherit; }
 .chip:hover { color: var(--text); border-color: var(--muted); }
 
 .chip[aria-pressed="true"] {
-  background: var(--text);
-  border-color: var(--text);
-  color: var(--bg);
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
 }
 
 /* Layout */
@@ -317,20 +363,14 @@ button { font: inherit; color: inherit; }
   display: inline-flex;
   align-items: center;
   padding: 2px 8px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--line-strong);
   border-radius: 999px;
-  background: var(--surface-2);
-  color: var(--muted);
+  background: transparent;
+  color: var(--violet-text);
   font-size: 11px;
   font-weight: 600;
   line-height: 1.5;
   white-space: nowrap;
-}
-
-.badge-label {
-  border-color: transparent;
-  background: var(--accent-soft);
-  color: var(--accent-text);
 }
 
 .tag {
@@ -384,23 +424,27 @@ button { font: inherit; color: inherit; }
 
 /* Watch grid */
 
+/* Sagas are constellations: a star on each heading, and a dotted line out to the edge. */
 .saga-heading {
   display: flex;
   align-items: center;
   gap: 14px;
   margin: 36px 0 0;
-  color: var(--muted);
+  color: var(--violet-text);
+  font-family: var(--display);
   font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.18em;
+  font-weight: 600;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
 }
+
+.saga-heading::before { content: "✦"; color: var(--accent); font-size: 14px; letter-spacing: 0; }
 
 .saga-heading::after {
   content: "";
   flex: 1;
-  height: 1px;
-  background: var(--line-strong);
+  height: 0;
+  border-top: 1px dashed var(--line-strong);
 }
 
 .phase-section { margin-top: 22px; }
@@ -415,9 +459,10 @@ button { font: inherit; color: inherit; }
 
 .phase-title {
   margin: 0;
+  font-family: var(--display);
   font-size: 22px;
-  font-weight: 750;
-  letter-spacing: -0.02em;
+  font-weight: 700;
+  letter-spacing: -0.01em;
 }
 
 .phase-years {
@@ -480,6 +525,23 @@ button { font: inherit; color: inherit; }
 
 .card { position: relative; }
 
+/* Each title is a star on the chart: a node on its poster's top edge, lit gold once watched. */
+.card::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  top: -5px;
+  width: 9px;
+  height: 9px;
+  margin-left: -4.5px;
+  border-radius: 50%;
+  background: var(--surface-3);
+  box-shadow: 0 0 0 2px var(--bg);
+}
+
+.card.is-watched::before { background: var(--accent); box-shadow: 0 0 0 2px var(--bg), 0 0 12px var(--accent); }
+
 .card-open {
   display: block;
   width: 100%;
@@ -491,7 +553,7 @@ button { font: inherit; color: inherit; }
   cursor: pointer;
 }
 
-.card .poster { box-shadow: var(--shadow-poster); }
+.card .poster { border: 1px solid var(--line); box-shadow: var(--shadow-poster); }
 
 .card-body {
   display: block;
@@ -505,7 +567,7 @@ button { font: inherit; color: inherit; }
   overflow: hidden;
   min-height: 2lh; /* One-line titles keep room for two, so the year and tags line up. */
   font-size: 14px;
-  font-weight: 650;
+  font-weight: 600;
   line-height: 1.3;
 }
 
@@ -520,9 +582,9 @@ button { font: inherit; color: inherit; }
   font-variant-numeric: tabular-nums;
 }
 
-.card .poster img { opacity: 0.4; filter: grayscale(1); }
+.card .poster img { opacity: 0.5; filter: grayscale(1) brightness(0.8) sepia(0.2) hue-rotate(180deg); }
 .card.is-watched .poster img { opacity: 1; filter: none; }
-.card.is-watched .poster { box-shadow: 0 0 0 2px var(--accent), var(--shadow-poster); }
+.card.is-watched .poster { box-shadow: 0 0 0 1px var(--accent), 0 0 24px rgba(242, 196, 109, 0.28); }
 
 .watch-toggle {
   display: inline-flex;
@@ -573,9 +635,10 @@ button { font: inherit; color: inherit; }
   top: 0;
   bottom: 0;
   left: var(--rail);
-  width: 2px;
+  /* The rail is a dotted orbit. */
+  width: 0;
   margin-left: -1px;
-  background: linear-gradient(180deg, var(--accent), var(--violet));
+  border-left: 1px dashed var(--line-strong);
   opacity: 0.45;
 }
 
@@ -602,8 +665,10 @@ button { font: inherit; color: inherit; }
 
 .tl-year {
   display: inline-block;
+  color: var(--accent-text);
+  font-family: var(--display);
   font-size: 22px;
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: -0.02em;
   font-variant-numeric: tabular-nums;
 }
@@ -660,10 +725,9 @@ button { font: inherit; color: inherit; }
   height: 8px;
   margin: -4px 0 0 -4px;
   border-radius: 50%;
-  background: var(--muted);
+  background: var(--violet);
+  box-shadow: 0 0 8px var(--violet);
 }
-
-.tl-row.is-tagged::before { background: var(--violet); }
 
 .tl-open {
   display: flex;
@@ -673,7 +737,7 @@ button { font: inherit; color: inherit; }
   padding: 8px 56px 8px 8px;
   border: 1px solid var(--line);
   border-radius: 14px;
-  background: var(--surface);
+  background: rgba(11, 17, 34, 0.85);
   text-align: left;
   cursor: pointer;
   transition: border-color 0.2s, background-color 0.2s;
@@ -748,7 +812,15 @@ button { font: inherit; color: inherit; }
   color: var(--on-accent);
 }
 
-/* Story */
+/* Story: each chapter opens on its first title's backdrop, the title set large over it in the display face, the
+   posters overlapping its foot, and the text below in one readable column. Each chapter takes its phase's planet colours. */
+
+.chapter[data-phase="1"], .detail[data-phase="1"] { --p2: #c4652f; --p1: #ffd9ae; --p3: #3a1206; }
+.chapter[data-phase="2"], .detail[data-phase="2"] { --p2: #3f7fd0; --p1: #cdeeff; --p3: #0a1a42; }
+.chapter[data-phase="3"], .detail[data-phase="3"] { --p2: #8a48cc; --p1: #f2d2ff; --p3: #1f0838; }
+.chapter[data-phase="4"], .detail[data-phase="4"] { --p2: #27a088; --p1: #c4ffee; --p3: #052e27; }
+.chapter[data-phase="5"], .detail[data-phase="5"] { --p2: #c79a2f; --p1: #fff2c0; --p3: #352404; }
+.chapter[data-phase="6"], .detail[data-phase="6"] { --p2: #c2404f; --p1: #ffd0d6; --p3: #36080f; }
 
 .saga-block { margin-top: 44px; }
 
@@ -756,7 +828,8 @@ button { font: inherit; color: inherit; }
 
 .saga-title {
   margin: 0;
-  font-size: clamp(28px, 5vw, 40px);
+  font-family: var(--display);
+  font-size: clamp(36px, 7vw, 64px);
   font-weight: 800;
   letter-spacing: -0.03em;
   line-height: 1.1;
@@ -771,30 +844,56 @@ button { font: inherit; color: inherit; }
 .chapter {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 16px;
-  margin: 14px 0;
-  padding: 20px;
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  background: var(--surface);
+  margin: 28px 0 64px;
 }
+
+.story-banner {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: clamp(240px, 32vw, 400px);
+  padding: 28px 28px 76px;
+  border-radius: 22px;
+  overflow: hidden;
+  /* Shown while the backdrop loads, or if a title has none. */
+  background: radial-gradient(ellipse at 70% 20%, var(--p2), var(--p3) 70%);
+}
+
+.story-banner img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.75; }
+
+.story-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(5, 8, 19, 0) 25%, rgba(5, 8, 19, 0.95) 100%),
+    linear-gradient(90deg, rgba(5, 8, 19, 0.7), rgba(5, 8, 19, 0) 65%);
+}
+
+.story-banner .chapter-header { position: relative; z-index: 1; max-width: 760px; }
 
 .chapter-phase {
   margin: 0 0 4px;
-  color: var(--accent-text);
+  color: var(--p1);
+  font-family: var(--display);
   font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
+  font-weight: 500;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
 }
 
 .chapter-title {
   margin: 0;
-  font-size: 22px;
-  font-weight: 750;
+  font-family: var(--display);
+  font-size: clamp(30px, 5vw, 54px);
+  font-weight: 800;
   letter-spacing: -0.02em;
-  line-height: 1.2;
+  line-height: 1.02;
+  text-wrap: balance;
 }
+
+/* Myanmar needs its own face, a size smaller, for the marks above and below its letters. */
+.chapter-title:lang(my) { font-family: var(--font); font-size: clamp(26px, 4vw, 42px); }
 
 .threads {
   list-style: none;
@@ -807,17 +906,22 @@ button { font: inherit; color: inherit; }
 
 .strip {
   list-style: none;
-  /* Extra room inside the scroll box so the watched ring and its glow aren't clipped. */
-  margin: -4px -20px -12px;
-  padding: 4px 20px 16px;
-  scroll-padding-inline: 20px;
   display: grid;
   grid-auto-flow: column;
-  grid-auto-columns: 64px;
   gap: 8px;
   overflow-x: auto;
   scroll-snap-type: x proximity;
   scrollbar-width: thin;
+}
+
+/* Under the banner, overlapping its foot; extra room inside the scroll box so the watched ring and its glow aren't clipped. */
+.chapter .strip {
+  position: relative;
+  z-index: 1;
+  margin: -56px 0 0;
+  padding: 4px 28px 16px;
+  scroll-padding-inline: 28px;
+  grid-auto-columns: 84px;
 }
 
 .strip-entry { scroll-snap-align: start; }
@@ -839,7 +943,7 @@ button { font: inherit; color: inherit; }
 
 .strip-item.is-watched .poster img { opacity: 1; filter: none; }
 
-.strip-item.is-watched .poster { box-shadow: 0 0 0 2px var(--accent), 0 6px 18px var(--accent-soft); }
+.strip-item.is-watched .poster { box-shadow: 0 0 0 2px var(--accent), 0 0 18px rgba(242, 196, 109, 0.35); }
 
 .strip-check {
   position: absolute;
@@ -859,13 +963,13 @@ button { font: inherit; color: inherit; }
 
 .strip-item.is-watched .strip-check { display: flex; }
 
-.chapter-text { position: relative; }
+.chapter-text { position: relative; max-width: 760px; padding: 16px 28px 0; }
 
 .chapter-body p {
   margin: 0 0 14px;
   max-width: 70ch;
-  font-size: 16px;
-  line-height: 1.7;
+  font-size: 17px;
+  line-height: 1.75;
 }
 
 .chapter-body p:last-child { margin-bottom: 0; }
@@ -935,11 +1039,24 @@ button { font: inherit; color: inherit; }
   padding: 0;
   border: 1px solid var(--line-strong);
   border-radius: 22px;
-  background: var(--surface);
+  background: #0a1020;
   color: var(--text);
   box-shadow: var(--shadow);
   overflow-y: auto;
   overscroll-behavior: contain;
+}
+
+/* Title details fill the screen. The title's backdrop stays behind the whole page, the title is set large low on the
+   first screen, and the text scrolls up over the image in one readable column. Colours follow the title's phase. */
+.detail:not(.search) {
+  width: 100%;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: #050813;
+  scroll-timeline: --detail block;
 }
 
 .detail::backdrop {
@@ -982,18 +1099,30 @@ button { font: inherit; color: inherit; }
 .detail-toggle[aria-pressed="false"] .label-watched { display: none; }
 
 .detail-hero {
-  position: relative;
-  aspect-ratio: 21 / 9;
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  margin-bottom: -100dvh;
   background: var(--poster-bg);
   overflow: hidden;
 }
 
+/* The backdrop dims as you scroll into the text, so the text never sits over the bright parts of the image. The hero
+   clips its image, which makes it a scroll container itself, so the timeline is named on the dialog. */
 .detail-hero img {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  opacity: 0.55;
+  animation: detail-backdrop-dim linear both;
+  animation-timeline: --detail;
+  animation-range: 0 60dvh;
+}
+
+@keyframes detail-backdrop-dim {
+  to { opacity: 0.16; }
 }
 
 .detail-hero::after {
@@ -1001,18 +1130,21 @@ button { font: inherit; color: inherit; }
   position: absolute;
   /* One pixel past the edge: the height is fractional, and Chrome shows the background in the last row. */
   inset: 0 0 -1px;
-  background: linear-gradient(180deg, transparent 35%, var(--surface) 100%);
+  background:
+    linear-gradient(180deg, rgba(5, 8, 19, 0.2) 0%, rgba(5, 8, 19, 0.55) 45%, rgba(5, 8, 19, 0.96) 80%),
+    linear-gradient(90deg, rgba(5, 8, 19, 0.6), rgba(5, 8, 19, 0) 60%);
 }
 
 .detail-content {
   position: relative;
-  margin-top: -110px;
-  padding: 0 32px 36px;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 42dvh 32px 48px;
 }
 
 .detail-head {
   display: grid;
-  grid-template-columns: 160px minmax(0, 1fr);
+  grid-template-columns: 132px minmax(0, 1fr);
   grid-template-rows: 1fr auto auto;
   grid-template-areas:
     "poster info"
@@ -1033,19 +1165,21 @@ button { font: inherit; color: inherit; }
 
 .detail-eyebrow {
   margin: 0 0 4px;
-  color: var(--accent-text);
+  color: var(--p1, var(--accent-text));
+  font-family: var(--display);
   font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
+  font-weight: 500;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
 }
 
 .detail-title {
   margin: 0;
-  font-size: clamp(24px, 4vw, 36px);
+  font-family: var(--display);
+  font-size: clamp(36px, 6vw, 72px);
   font-weight: 800;
-  letter-spacing: -0.03em;
-  line-height: 1.1;
+  letter-spacing: -0.025em;
+  line-height: 1;
 }
 
 .detail-facts {
@@ -1098,7 +1232,7 @@ button { font: inherit; color: inherit; }
 .detail-hook {
   margin: 28px 0 0;
   padding-left: 16px;
-  border-left: 3px solid var(--accent);
+  border-left: 3px solid var(--p2, var(--accent));
   font-size: 18px;
   line-height: 1.55;
 }
@@ -1129,12 +1263,15 @@ button { font: inherit; color: inherit; }
 
 .detail-section-title {
   margin: 32px 0 10px;
-  color: var(--muted);
+  color: var(--p1, var(--violet-text));
+  font-family: var(--display);
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
 }
+
+.detail-section-title::before { content: "✦ "; color: var(--p2, var(--accent)); }
 
 .detail-section-title:focus { outline: none; }
 
@@ -1229,6 +1366,45 @@ p.sources {
 .egg:first-child { border-top: 0; padding-top: 4px; }
 
 .egg p { margin: 8px 0 0; }
+
+/* Previous and next along the bottom. The bar fades in over the text below it, so the text never shows through
+   between the buttons. */
+.detail-neighbours {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+  background: linear-gradient(180deg, rgba(5, 8, 19, 0), #050813 45%);
+}
+
+.detail-neighbour {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(14, 20, 40, 0.8);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s, opacity 0.2s;
+}
+
+.detail-neighbour:hover:not(:disabled) { border-color: var(--line-strong); }
+.detail-neighbour:disabled { opacity: 0.4; cursor: default; }
+.detail-neighbour .icon { flex: none; color: var(--muted); }
+.detail-neighbour.is-nextTitle { flex-direction: row-reverse; }
 
 /* Search dialog */
 
@@ -1442,10 +1618,6 @@ p.sources {
 
 /* Myanmar */
 
-:lang(my) {
-  font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Myanmar Sangam MN", "Noto Sans Myanmar", "Myanmar Text", Padauk, sans-serif;
-}
-
 body:lang(my),
 .about:lang(my),
 .language-option:lang(my),
@@ -1476,7 +1648,6 @@ p.sources:lang(my),
 .disputed-label:lang(my),
 .phase-title:lang(my),
 .tl-year:lang(my),
-.saga-title:lang(my),
 .chapter-title:lang(my) {
   letter-spacing: normal;
   text-transform: none;
@@ -1509,12 +1680,9 @@ p.sources:lang(my),
     border-radius: 0;
   }
 
-  .detail-hero { aspect-ratio: 16 / 10; }
+  .detail-content { padding-inline: 18px; }
 
-  .detail-content {
-    margin-top: -72px;
-    padding: 0 18px calc(32px + env(safe-area-inset-bottom));
-  }
+  .detail-title { font-size: 32px; }
 
   .detail-head {
     grid-template-columns: 96px minmax(0, 1fr);
@@ -1539,9 +1707,11 @@ p.sources:lang(my),
     grid-auto-columns: 72px;
   }
 
-  .chapter { padding: 18px 16px; border-radius: 16px; }
+  .story-banner { padding: 20px 16px 72px; border-radius: 18px; }
 
-  .strip { margin: -4px -16px -12px; padding: 4px 16px 16px; scroll-padding-inline: 16px; }
+  .chapter .strip { padding-inline: 16px; scroll-padding-inline: 16px; }
+
+  .chapter-text { padding-inline: 16px; }
 
   .chapter-lock-pill {
     flex-direction: column;
@@ -1636,30 +1806,6 @@ p.sources:lang(my),
 
   .tl-row:nth-child(odd)::before { left: auto; right: -32px; margin: -4px 0 0 0; }
   .tl-row:nth-child(even)::before { left: -32px; margin: -4px 0 0 0; }
-
-  .chapter {
-    grid-template-columns: minmax(0, 1fr) 272px;
-    grid-template-areas:
-      "head strip"
-      "text strip";
-    align-items: start;
-    gap: 18px 36px;
-    padding: 28px 32px;
-  }
-
-  .chapter-header { grid-area: head; }
-  .chapter-text { grid-area: text; }
-
-  .strip {
-    grid-area: strip;
-    margin: 0;
-    padding: 0;
-    grid-auto-flow: row;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    overflow: visible;
-  }
-
-  .chapter-title { font-size: 26px; }
 }
 
 @media (min-width: 1200px) {
@@ -1696,4 +1842,709 @@ p.sources:lang(my),
     animation: none !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* Watch: the space flight, and the header that floats over it, built with the scene. Under reduced motion the watch
+   view stays the flat grid with the masthead. */
+
+/* The track gives the scroll length; the view sticks to the screen for all of it, and the scene inside moves along z. */
+.space-track {
+  --lane: 150px;
+  /* Side titles ride a lane further out; on phones only a little, so the bends never push them off screen. */
+  --side-lane: 160px;
+  position: relative;
+  height: calc(var(--scroll-length) + 100dvh);
+  view-timeline: --space block;
+}
+
+.space-view {
+  position: sticky;
+  top: 0;
+  width: 100vw;
+  height: 100dvh;
+  margin-left: calc(50% - 50vw);
+  overflow: hidden;
+  perspective: 900px;
+  perspective-origin: 50% 46%;
+}
+
+.space {
+  position: absolute;
+  left: 50%;
+  top: 52%;
+  transform-style: preserve-3d;
+}
+
+.space-obj {
+  position: absolute;
+  left: 0;
+  top: 0;
+  translate: -50% -50%;
+  transform: translate3d(var(--px), 0, var(--pz)) rotateY(var(--turn)) translate3d(calc(var(--x) * var(--lane)), var(--y), 0);
+  animation: space-life linear both;
+  animation-timeline: --space;
+  animation-range: contain var(--in) contain var(--out);
+}
+
+/* Far things fade in out of the dark; anything passes the camera at full strength and fades only in its last few steps. */
+@keyframes space-life {
+  0% { opacity: 0; visibility: hidden; }
+  20% { opacity: 1; visibility: visible; }
+  95% { opacity: 1; visibility: visible; }
+  100% { opacity: 0; visibility: hidden; }
+}
+
+/* Every card and phase sign has a stop where it is seen best. The script settles on the next one in the direction you
+   were scrolling (CSS snapping cannot know the direction, so it would also pull you back). */
+.space-stop {
+  position: absolute;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+
+.space-card { width: 190px; margin: 0; padding: 0; list-style: none; }
+.space-card .card::before { display: none; }
+/* In space every poster shows in full colour; watched ones carry the gold ring and check. */
+.space-card .poster img { opacity: 1; filter: none; }
+.space-card .card { transition: opacity 0.2s, filter 0.2s; }
+.space-card.is-dimmed .card { opacity: 0.2; filter: grayscale(1); }
+.space-card .card-title { text-shadow: 0 1px 10px rgba(5, 8, 19, 0.9); }
+
+.space-sign { width: min(88vw, 760px); text-align: center; }
+
+.space-saga {
+  margin: 0 0 10px;
+  color: var(--violet-text);
+  font-family: var(--display);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.space-title {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 96px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  background: var(--wordmark);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.space-facts { display: flex; justify-content: center; gap: 14px; margin: 14px 0 0; color: var(--muted); font-size: 18px; }
+.space-facts .phase-count { margin: 0; }
+
+.space-star {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 0 6px rgba(205, 238, 255, 0.9);
+}
+
+/* --face turns the planet square to the camera every frame, so it always reads as a ball, never an oval. */
+.space-planet {
+  width: 1100px;
+  aspect-ratio: 1;
+  transform: translate3d(var(--px), 0, var(--pz)) rotateY(var(--turn)) translate3d(calc(var(--x) * var(--lane)), var(--y), 0) rotateY(var(--face, 0rad));
+}
+
+/* Bands are curved like latitudes seen from a little above, and tilted with the ring. */
+.space-planet-ball {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 34% 28%, rgba(255, 255, 255, 0.4), transparent 34%),
+    repeating-radial-gradient(ellipse 150% 90% at 50% -30%, transparent 0 6%, var(--band) 6% 9%, transparent 9% 13%),
+    radial-gradient(circle at 40% 35%, var(--p1) 0%, var(--p2) 45%, var(--p3) 100%);
+  box-shadow: inset -120px -80px 240px rgba(0, 0, 0, 0.8), 0 0 160px var(--p-glow);
+  rotate: -12deg;
+}
+
+/* The ring is a flat band seen edge-on: the far half sits behind the ball, the near half in front of it. */
+.space-planet-ring {
+  display: none;
+  position: absolute;
+  left: -30%;
+  right: -30%;
+  top: 41%;
+  height: 18%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, transparent 70%, var(--p-ring) 72%, transparent 79%, var(--p-ring-faint) 82%, var(--p-ring-faint) 90%, transparent 93%);
+  rotate: -12deg;
+}
+
+.space-planet-ring.is-far { clip-path: inset(0 0 50% 0); opacity: 0.7; }
+.space-planet-ring.is-near { clip-path: inset(50% 0 0 0); }
+
+.space-planet[data-phase="3"] .space-planet-ring,
+.space-planet[data-phase="5"] .space-planet-ring { display: block; }
+
+.space-planet { --p-ring-faint: color-mix(in srgb, var(--p-ring) 45%, transparent); }
+
+.space-planet[data-phase="1"], .system-planet[data-phase="1"] { --p1: #ffd9ae; --p2: #c4652f; --p3: #3a1206; --band: rgba(90, 30, 10, 0.25); --p-glow: rgba(255, 140, 70, 0.35); --p-ring: rgba(255, 217, 174, 0.5); }
+.space-planet[data-phase="2"], .system-planet[data-phase="2"] { --p1: #cdeeff; --p2: #3f7fd0; --p3: #0a1a42; --band: rgba(255, 255, 255, 0.08); --p-glow: rgba(100, 170, 255, 0.35); --p-ring: rgba(205, 238, 255, 0.5); }
+.space-planet[data-phase="3"], .system-planet[data-phase="3"] { --p1: #f2d2ff; --p2: #8a48cc; --p3: #1f0838; --band: rgba(40, 10, 70, 0.3); --p-glow: rgba(180, 110, 255, 0.35); --p-ring: rgba(242, 210, 255, 0.55); }
+.space-planet[data-phase="4"], .system-planet[data-phase="4"] { --p1: #c4ffee; --p2: #27a088; --p3: #052e27; --band: rgba(0, 40, 30, 0.25); --p-glow: rgba(70, 220, 180, 0.3); --p-ring: rgba(196, 255, 238, 0.5); }
+.space-planet[data-phase="5"], .system-planet[data-phase="5"] { --p1: #fff2c0; --p2: #c79a2f; --p3: #352404; --band: rgba(80, 50, 0, 0.28); --p-glow: rgba(255, 210, 100, 0.32); --p-ring: rgba(255, 242, 192, 0.55); }
+.space-planet[data-phase="6"], .system-planet[data-phase="6"] { --p1: #ffd0d6; --p2: #c2404f; --p3: #36080f; --band: rgba(60, 0, 10, 0.25); --p-glow: rgba(255, 110, 130, 0.35); --p-ring: rgba(255, 208, 214, 0.5); }
+
+@media (min-width: 900px) {
+  .space-track { --lane: 380px; --side-lane: 513px; }
+  .space-card { width: 230px; }
+}
+
+/* The end of the journey: one bold line. */
+.space-end {
+  width: max-content;
+  margin: 0;
+  font-family: var(--display);
+  font-size: min(64px, 11vw);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+/* The post-credits card: the classic end title, then the date. */
+.space-post-credits { width: max-content; max-width: 90vw; text-align: center; animation-name: space-arrive; }
+
+.space-return {
+  margin: 0;
+  font-family: var(--display);
+  font-size: min(44px, 7.4vw);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1.15;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.space-return-next { margin: 14px 0 0; color: var(--muted); font-size: 16px; }
+
+.space-return:lang(my) { letter-spacing: normal; text-transform: none; line-height: 1.5; }
+
+.space-end:lang(my) { letter-spacing: normal; line-height: 1.5; }
+
+@keyframes space-arrive {
+  0% { opacity: 0; visibility: hidden; }
+  100% { opacity: 1; visibility: visible; }
+}
+
+/* The rail is the scrollbar in the watch view, so the browser's own is hidden there; Timeline and Story keep it. */
+html.is-watch-view:has(.space-track) { scrollbar-width: none; }
+html.is-watch-view:has(.space-track)::-webkit-scrollbar { display: none; }
+
+/* The header in two parts: brand, search and language along the top; the views and the filter button in a dock, at
+   the bottom on phones (thumb reach) and centred in the top row on wide screens. Both keep one inset from the screen
+   edges. Progress shows on the first screen and in each phase sign. */
+body:has(.space-track) { --chrome-inset: 16px; --chrome-size: 44px; }
+
+@media (min-width: 900px) {
+  body:has(.space-track) { --chrome-inset: 24px; }
+}
+
+body:has(.space-track) .masthead { display: none; }
+
+/* The parts are placed on the screen one by one, so the bar itself must neither move nor filter: either would make it
+   the box its fixed parts are placed in. */
+body:has(.space-track) .toolbar {
+  position: static;
+  border: 0;
+  background: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+/* The watch view starts at the very top, so the camera moves from the first pixel of scroll. Timeline and Story
+   leave room for the top row and the dock. */
+body:has(#panel-watch:not([hidden]) .space-track) .main { padding-top: 0; }
+body:has(#panel-watch[hidden]) .main { padding-top: calc(var(--chrome-size) + var(--chrome-inset) * 2); padding-bottom: calc(var(--chrome-size) + var(--chrome-inset) * 3); }
+
+body:has(.space-track) .toolbar-inner {
+  position: fixed;
+  z-index: 10;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  max-width: none;
+  margin: 0;
+  padding: calc(var(--chrome-inset) + env(safe-area-inset-top)) var(--chrome-inset) 12px;
+  transition: translate 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Over Timeline and Story text the top row gets a backing; over space it floats bare. */
+body:has(#panel-watch[hidden]) .toolbar-inner {
+  background: var(--toolbar-bg);
+  -webkit-backdrop-filter: saturate(1.5) blur(18px);
+  backdrop-filter: saturate(1.5) blur(18px);
+  box-shadow: 0 1px 0 var(--line);
+}
+
+body:has(.space-track) .bar-brand .wordmark { font-size: 20px; line-height: 1; }
+
+body:has(.space-track) .bar-actions { display: flex; align-items: center; gap: 8px; }
+
+/* Round glass buttons: search, language and filter share one look and one height. */
+body:has(.space-track) .search-open,
+body:has(.space-track) .language-option,
+body:has(.space-track) .filter-open {
+  height: var(--chrome-size);
+  min-height: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: rgba(11, 17, 34, 0.6);
+  -webkit-backdrop-filter: blur(18px) saturate(1.4);
+  backdrop-filter: blur(18px) saturate(1.4);
+  color: var(--muted);
+  font-family: var(--display);
+  font-size: 13px;
+  font-weight: 500;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+body:has(.space-track) .search-open:hover,
+body:has(.space-track) .language-option:hover,
+body:has(.space-track) .filter-open:hover { color: var(--text); border-color: var(--muted); }
+
+body:has(.space-track) .search-open { width: var(--chrome-size); }
+
+/* One button for the language you can switch to. */
+body:has(.space-track) .language { position: static; padding: 0; border: 0; }
+body:has(.space-track) .language-option[aria-pressed="true"] { display: none; }
+body:has(.space-track) .language-option { min-width: var(--chrome-size); padding: 0 14px; }
+
+/* The display face has no Myanmar letters, so the Myanmar language button keeps the text face. */
+body:has(.space-track) .language-option:lang(my) { font-family: var(--font); }
+
+/* The dock: views and filter as one unit, centred at the bottom, clear of the home indicator. */
+.bar-dock {
+  position: fixed;
+  z-index: 10;
+  left: 50%;
+  bottom: calc(var(--chrome-inset) + env(safe-area-inset-bottom));
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  translate: -50% 0;
+  transition: translate 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+body:has(.space-track) .tabs {
+  gap: 2px;
+  padding: 4px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: rgba(11, 17, 34, 0.72);
+  -webkit-backdrop-filter: blur(22px) saturate(1.5);
+  backdrop-filter: blur(22px) saturate(1.5);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+body:has(.space-track) .tab { flex: none; min-width: 0; min-height: var(--chrome-size); padding: 0 18px; }
+body:has(.space-track) .tab[aria-selected="true"] { background: var(--accent); color: var(--on-accent); box-shadow: none; }
+
+/* The filter button is as tall as the dock beside it: the tabs plus the dock's padding and border. */
+body:has(.space-track) .filter-open {
+  anchor-name: --filter-open;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: calc(var(--chrome-size) + 10px);
+  padding: 0 20px 0 18px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+
+body:has(#panel-watch[hidden]) .filter-open { display: none; }
+
+/* Phones: the dock spans the same inset as the top row, the three views sharing the width equally. */
+@media (max-width: 899px) {
+  .bar-dock { left: var(--chrome-inset); right: var(--chrome-inset); translate: none; }
+  body:has(.space-track) .tabs { flex: 1; }
+  body:has(.space-track) .tab { flex: 1; padding: 0 12px; }
+  body:has(.space-track) .filter-open { flex: none; width: calc(var(--chrome-size) + 10px); padding: 0; }
+  body:has(.space-track) .filter-open-label { display: none; }
+}
+
+/* Wide screens have room in the top row, so the dock moves up there, centred on the row's middle line. */
+@media (min-width: 900px) {
+  .bar-dock {
+    top: calc(env(safe-area-inset-top) + var(--chrome-inset) + var(--chrome-size) / 2);
+    bottom: auto;
+    translate: -50% -50%;
+  }
+
+  body:has(#panel-watch[hidden]) .main { padding-bottom: 0; }
+}
+
+/* Scrolling down tucks both parts away (the script sets is-chrome-tucked); keyboard focus inside brings them back. */
+.is-chrome-tucked body:has(.space-track) .toolbar:not(:focus-within) .toolbar-inner { translate: 0 -100%; }
+.is-chrome-tucked body:has(.space-track) .toolbar:not(:focus-within) .bar-dock { translate: -50% calc(100% + var(--chrome-inset) + env(safe-area-inset-bottom)); }
+
+@media (max-width: 899px) {
+  .is-chrome-tucked body:has(.space-track) .toolbar:not(:focus-within) .bar-dock { translate: 0 calc(100% + var(--chrome-inset) + env(safe-area-inset-bottom)); }
+}
+
+/* On wide screens the dock leaves upwards with the top row: its own height plus the room above its middle line. */
+@media (min-width: 900px) {
+  .is-chrome-tucked body:has(.space-track) .toolbar:not(:focus-within) .bar-dock { translate: -50% calc(-150% - env(safe-area-inset-top) - var(--chrome-inset) - var(--chrome-size) / 2); }
+}
+
+/* app.css shows the filters as a flex row, which would beat the browser's rule that hides a closed popover. */
+body:has(.space-track) .filters:not(:popover-open) { display: none; }
+
+/* The filters open above their button, lined up with its right edge. */
+body:has(.space-track) .filters:popover-open {
+  position: fixed;
+  position-anchor: --filter-open;
+  inset: auto;
+  right: anchor(right);
+  bottom: calc(anchor(top) + 10px);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: max-content;
+  min-width: 180px;
+  margin: 0;
+  padding: 6px;
+  overflow: visible;
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  background: rgba(11, 17, 34, 0.92);
+  -webkit-backdrop-filter: blur(20px) saturate(1.4);
+  backdrop-filter: blur(20px) saturate(1.4);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  color: var(--text);
+}
+
+body:has(.space-track) .filters:popover-open .chip { justify-content: flex-start; min-height: var(--chrome-size); border: 0; border-radius: 10px; text-align: left; }
+body:has(.space-track) .filters:popover-open .chip[aria-pressed="false"] { background: transparent; }
+body:has(.space-track) .filters:popover-open .chip[aria-pressed="false"]:hover { background: var(--surface-2); }
+
+/* With the dock in the top row, the filters open below their button instead. */
+@media (min-width: 900px) {
+  body:has(.space-track) .filters:popover-open { top: calc(anchor(bottom) + 10px); bottom: auto; }
+}
+
+/* The first screen. */
+/* The solar system stands far down the path, so it is drawn larger (the last scale) to look the same size on the first
+   screen; zoom would also push it further away. It holds while you start to move, then fades out across the second
+   half of its approach. */
+.space-hero {
+  width: min(140vw, 1500px);
+  text-align: center;
+  transform: translate3d(var(--px), 0, var(--pz)) rotateY(var(--turn)) translate3d(calc(var(--x) * var(--lane)), var(--y), 0) scale(1.45);
+  animation-name: hero-depart;
+  animation-range: contain 0px contain var(--out);
+}
+
+@keyframes hero-depart {
+  0%, 45% { opacity: 1; visibility: visible; }
+  100% { opacity: 0; visibility: hidden; }
+}
+/* app.css pads the eyebrow's right side to clear the masthead's language switcher, which isn't here; it would push the
+   centred line off centre. */
+.space-hero .eyebrow { margin: 0; padding-right: 0; font-size: 18px; }
+
+.space-hero-title {
+  margin: 10px 0 0;
+  font-family: var(--display);
+  font-size: min(150px, 13vw);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+  background: var(--wordmark);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.space-hero-count { margin: 14px 0 0; color: var(--muted); font-size: 26px; }
+
+.space-hero-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 16px 0 0;
+  color: var(--faint);
+  font-size: 22px;
+}
+
+/* Side titles: the same poster cards, smaller, higher and further out, so they read as asides to the main films. */
+.space-card.is-side { --lane: var(--side-lane); width: 140px; }
+.space-card.is-side .card-title { font-size: 12px; }
+.space-card.is-side .card-toggle { top: 6px; right: 6px; width: 30px; height: 30px; }
+
+@media (min-width: 900px) {
+  .space-card.is-side { width: 160px; }
+}
+
+/* Phones: a phase name stays on one line, at a size the narrow screen can show whole. */
+@media (max-width: 899px) {
+  .space-sign { width: max-content; max-width: none; }
+  .space-title { font-size: 64px; white-space: nowrap; }
+}
+
+/* Phones: one card at a time on the centre line, drawn large; side titles a size smaller. A card fades out over its
+   last quarter, so it eases away as the camera passes instead of swelling over the screen. */
+.space-track.is-single-lane .space-card { width: 230px; animation-name: space-life-single; }
+
+@keyframes space-life-single {
+  0% { opacity: 0; visibility: hidden; }
+  20% { opacity: 1; visibility: visible; }
+  75% { opacity: 1; visibility: visible; }
+  100% { opacity: 0; visibility: hidden; }
+}
+.space-track.is-single-lane .space-card.is-side { width: 180px; }
+
+/* The caption under the poster shows its text, so the card's own text is kept only for screen readers: it still
+   names the card's button. */
+.space-track.is-single-lane .space-card .card-body {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.space-caption {
+  position: absolute;
+  left: var(--chrome-inset);
+  right: var(--chrome-inset);
+  bottom: calc(var(--chrome-size) + 10px + var(--chrome-inset) * 2 + env(safe-area-inset-bottom));
+  text-align: center;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.space-caption-count {
+  margin: 0 0 10px;
+  color: var(--accent-text);
+  font-family: var(--display);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.space-caption-count:lang(my) { font-family: var(--font); letter-spacing: normal; }
+
+.space-caption-title {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.space-caption-meta { display: flex; justify-content: center; margin-top: 12px; }
+.space-caption-meta .meta { margin: 0; justify-content: center; font-size: 13px; }
+
+/* The solar system on the first screen: a tilted plane of orbits, drawn flat (the hero fades, so it is not a 3D context). */
+.system { position: relative; width: 100%; aspect-ratio: 1.6; margin-top: 8px; }
+
+.system-plane {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 100%;
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  transform: rotateX(66deg);
+  transform-style: preserve-3d;
+}
+
+.system-sun {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 9%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  translate: -50% -50%;
+  transform: rotateX(-66deg);
+  background: radial-gradient(circle at 40% 38%, #fff6dc, #f2c46d 45%, #b86a1c);
+  box-shadow: 0 0 60px rgba(242, 196, 109, 0.7), 0 0 160px rgba(242, 160, 70, 0.35);
+}
+
+.system-orbit {
+  --size: calc(22% + var(--orbit) * 14%);
+  --year: calc(50s + var(--orbit) * 22s);
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--size);
+  aspect-ratio: 1;
+  border: 2px solid rgba(160, 190, 255, 0.16);
+  border-radius: 50%;
+  translate: -50% -50%;
+  transform-style: preserve-3d;
+  animation: system-spin var(--year) linear infinite;
+  animation-delay: calc(var(--year) * var(--orbit) * -0.37);
+}
+
+.system-body {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  translate: -50% -50%;
+  transform-style: preserve-3d;
+  animation: system-spin var(--year) linear infinite reverse;
+  animation-delay: calc(var(--year) * var(--orbit) * -0.37);
+}
+
+.system-planet {
+  position: relative;
+  display: block;
+  width: calc(38px + var(--orbit) * 5px);
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  transform: rotateX(-66deg);
+  transform-style: preserve-3d;
+  background: radial-gradient(circle at 36% 30%, var(--p1), var(--p2) 50%, var(--p3));
+  box-shadow: inset -8px -6px 14px rgba(0, 0, 0, 0.6), 0 0 26px var(--p-glow);
+  cursor: pointer;
+}
+
+.system-label {
+  position: absolute;
+  left: 50%;
+  top: calc(100% + 8px);
+  translate: -50% 0;
+  color: var(--muted);
+  font-size: 20px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* On phones the orbits are too close for labels, so the phase number sits on the planet instead. */
+.system-number {
+  display: none;
+  color: rgba(0, 0, 0, 0.7);
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+@media (max-width: 899px) {
+  .system-planet { display: grid; place-items: center; }
+  .system-number { display: block; }
+  .system-label { display: none; }
+}
+
+.system-planet:hover .system-label,
+.system-planet:focus-visible .system-label { color: var(--text); }
+
+@keyframes system-spin { to { rotate: z 360deg; } }
+
+/* The side rail: small horizontal ticks; the ones near the scroll position grow wider and brighter, the rest narrow and fade. */
+.space-rail {
+  position: fixed;
+  z-index: 9;
+  right: 8px;
+  top: 50%;
+  width: 32px;
+  height: min(44dvh, 400px);
+  translate: 0 -40%;
+  border-radius: 8px;
+  touch-action: none;
+  cursor: pointer;
+}
+
+.space-rail:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+.space-rail-tick {
+  --rest: 0.3;
+  --rest-opacity: 0.22;
+  position: absolute;
+  left: 50%;
+  top: calc(var(--at) * 100%);
+  width: 18px;
+  height: 1px;
+  margin-left: -9px;
+  border-radius: 1px;
+  background: var(--text);
+  pointer-events: none;
+  animation: rail-tick linear both;
+  animation-timeline: scroll(root);
+  animation-range: calc(var(--at) * 100% - 6%) calc(var(--at) * 100% + 6%);
+}
+
+.space-rail-tick.is-phase { --rest: 0.6; --rest-opacity: 0.5; height: 2px; margin-top: -1px; }
+
+@keyframes rail-tick {
+  0%, 100% { scale: var(--rest) 1; opacity: var(--rest-opacity); }
+  50% { scale: 1 1; opacity: 1; }
+}
+
+.space-rail-now,
+.space-rail-peek {
+  position: absolute;
+  right: calc(100% + 2px);
+  translate: 0 -50%;
+  font-size: 12px;
+  white-space: nowrap;
+  pointer-events: none;
+  transition: opacity 0.15s;
+}
+
+/* Follows the scroll position down the rail, like the widest tick. */
+.space-rail-now {
+  color: var(--muted);
+  font-weight: 500;
+  animation: rail-follow linear both;
+  animation-timeline: scroll(root);
+}
+
+@keyframes rail-follow { from { top: 0%; } to { top: 100%; } }
+
+.space-rail-peek {
+  padding: 4px 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 600;
+  opacity: 0;
+}
+
+.space-rail.is-peeking .space-rail-peek { opacity: 1; }
+.space-rail.is-peeking .space-rail-now { opacity: 0; }
+
+@media (max-width: 899px) {
+  .space-rail { right: 0; }
+  .space-rail-now { display: none; }
+}
+
+/* A distant sun: drawn on the sky, not in the scene, so only turning moves it. */
+.space-sun {
+  position: absolute;
+  left: 50%;
+  top: 26%;
+  width: 56px;
+  aspect-ratio: 1;
+  margin: -28px 0 0 -28px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 42% 40%, #fff8e6, #f5d690 60%, #e0a84f);
+  box-shadow: 0 0 40px 6px rgba(242, 196, 109, 0.35), 0 0 180px 50px rgba(242, 160, 70, 0.1);
+  pointer-events: none;
+  opacity: 0;
 }
