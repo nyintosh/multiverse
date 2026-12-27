@@ -53,6 +53,7 @@ const STRINGS = {
     back: "Back",
     aboutTitle: "About Multiverse",
     fanProject: "Unofficial fan project. Not affiliated with or endorsed by Marvel or Disney.",
+    analyticsNotice: "This website counts visits with Cloudflare Web Analytics. It uses no cookies.",
     tabWatch: "Watch",
     tabTimeline: "Timeline",
     tabStory: "Story",
@@ -127,6 +128,7 @@ const STRINGS = {
     back: "နောက်ပြန်သွားမယ်",
     aboutTitle: "Multiverse အကြောင်း",
     fanProject: "ပရိသတ်တစ်ယောက် လုပ်ထားတာဖြစ်ပြီး တရားဝင် မဟုတ်ပါဘူး။ Marvel ဒါမှမဟုတ် Disney နဲ့ မသက်ဆိုင်သလို သူတို့ရဲ့ ထောက်ခံချက်လည်း မရှိပါဘူး။",
+    analyticsNotice: "ဒီဝက်ဘ်ဆိုက်က လာကြည့်တဲ့ အကြိမ်ရေကို Cloudflare Web Analytics နဲ့ ရေတွက်ပါတယ်။ ကွတ်ကီး မသုံးပါဘူး။",
     tmdbNotice: "ဒီဝက်ဘ်ဆိုက်က TMDB နဲ့ TMDB API တွေကို သုံးထားပေမဲ့ TMDB က ထောက်ခံထားတာ၊ အသိအမှတ်ပြုထားတာ ဒါမှမဟုတ် ခွင့်ပြုထားတာ မဟုတ်ပါဘူး။",
     tabWatch: "ကြည့်မယ်",
     tabTimeline: "အချိန်မျဉ်း",
@@ -2149,6 +2151,7 @@ function renderStaticText() {
   document.getElementById("about-close").setAttribute("aria-label", t("close"));
   document.getElementById("about-title").textContent = t("aboutTitle");
   document.getElementById("about-fan").textContent = t("fanProject");
+  document.getElementById("about-analytics").textContent = t("analyticsNotice");
   // TMDB requires its notice word for word in English, so the translation goes under it.
   if (language === LANG_MY) document.getElementById("tmdb-notice").after(createElement("p", "", t("tmdbNotice")));
 }
